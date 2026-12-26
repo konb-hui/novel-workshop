@@ -37,7 +37,7 @@
 - `novel/批注记录.md` —— 逐条修改批注
 - `skills/popular-fiction-playbook/` —— 写法手册 SKILL.md v1.4.0 与 manifest
 - `experience/techniques/` —— 63 张标准化经验卡（frontmatter 分层与状态管理）
-- `knowledge/experience-registry.json` —— 经验分层（GLOBAL / GENRE / PROJECT / USER）与状态索引
+- `knowledge/experience-registry.json` —— 经验分层（GLOBAL / GENRE / PROJECT / USER）与状态索引；`knowledge/experience-usage-policy.md` 规定 `active / conditional / pending / revised / deprecated` 的使用门槛（当前 63 张卡全部 `pending`，只作待验证假设）；`knowledge/experience-claims.json` 存放核心卡结构化主张供冲突初筛
 - `经验/技法卡.md`、`经验/研究资料.md` —— 原版汇总与 33 份研究来源要点（只记链接与摘要，不转载原文）
 - `novel/knowledge/` —— 《忘川》专项知识库：人物弧光、关系进度、悬疑图、伏笔注册表（F1–F12 / N1–N4）、世界规则索引、红线清单、叙事状态与章节状态快照
 - `skills/` —— 14 个专业 Skill：`novel-director`（总控）+ `popular-fiction-playbook` + 剧情/场景/人物/对白/叙事/世界/悬疑/语言/读者/连续性/研究共 12 个专项
@@ -69,7 +69,7 @@
 ## 接手须知
 
 1. 续写前先读 `novel/manifest.json`、`novel/设定/设定_v20_当前.md` 与 `skills/popular-fiction-playbook/SKILL.md`，再读现行正文。
-2. 设定里的硬锚点、卷一红线、已确认保留项不可擅改；`reports/conflicts.json` 中的版本冲突待用户确认，不得自行覆盖。
+2. 设定里的硬锚点、卷一红线、已确认保留项不可擅改；版本进度描述由 `python scripts/check_setting_progress.py --write` 对照 manifest 校验，冲突写入 `reports/conflicts.json` 并须用户确认，不得自行覆盖（2026-12-26 已将进度/线上定本同步至序章 v37、第1章 v19，当前 0 冲突）。
 3. 局部返工按「草稿 → 逐条查 → 最小唯一补丁」执行，不整章润色、不凑错数。
-4. 校验命令：`python scripts/validate_manifest.py`、`python scripts/check_versions.py --report`、`python scripts/validate_references.py`、`python scripts/check_redlines.py --file <文本> --chapter <章ID>`、`python scripts/check_experience_conflicts.py --write-default`、`python scripts/restore_version.py --chapter PROLOGUE --version 36`。
-5. 反馈与经验：新反馈写入 `feedback/feedback-log.json`，候选经验默认 `pending`、`confidence: null`；未经用户批准不得改 PROJECT/USER 层硬规则或把候选升为 GLOBAL 核心规则；《忘川》红线保护见 `novel/knowledge/redlines.md`。
+4. 校验命令：`python scripts/validate_manifest.py`、`python scripts/check_versions.py --report`、`python scripts/validate_references.py`（含 Skill/工作流中的仓库路径与 claims 校验）、`python scripts/check_redlines.py --file <文本> --chapter <章ID>`、`python scripts/check_setting_progress.py --write`、`python scripts/check_experience_conflicts.py --write-default`、`python scripts/restore_version.py --chapter PROLOGUE --version 36`。
+5. 反馈与经验：新反馈写入 `feedback/feedback-log.json`；`python scripts/feedback_to_candidates.py <feedback.json> --out <json>` 支持数组或 `{"items":[...]}` 输入，认可意见生成 `pending`、`confidence: null` 候选，拒绝意见只记反面案例；未经用户批准不得改 PROJECT/USER 层硬规则或把候选升为 GLOBAL 核心规则；《忘川》红线保护见 `novel/knowledge/redlines.md`（机检只做词语初筛，语义由 Continuity Auditor 按人物认知与上下文复核）。

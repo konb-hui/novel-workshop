@@ -13,13 +13,25 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_REGISTRY = ROOT / "knowledge" / "experience-registry.json"
+DEFAULT_CLAIMS = ROOT / "knowledge" / "experience-claims.json"
 DEFAULT_OUT = ROOT / "reports" / "experience-conflicts.json"
 
 
 def load_cards(path):
     data = json.loads(Path(path).read_text(encoding="utf-8"))
     cards = data.get("cards", data if isinstance(data, list) else [])
-    return [c for c in cards if isinstance(c, dict)]
+    cards = [c for c in cards if isinstance(c, dict)]
+    is_default = Path(path).resolve() == DEFAULT_REGISTRY.resolve()
+    if is_default and DEFAULT_CLAIMS.exists():
+        side = json.loads(DEFAULT_CLAIMS.read_text(encoding="utf-8")).get("claims", {})
+        known = {c.get("id") for c in cards}
+        for c in cards:
+            if c.get("id") in side and not c.get("claims"):
+                c["claims"] = side[c["id"]]
+        unknown = sorted(set(side) - known)
+        if unknown:
+            raise SystemExit(f"experience-claims.json references unknown card ids: {unknown}")
+    return cards
 
 
 def scope_label(card):

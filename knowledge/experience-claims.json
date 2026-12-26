@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "note": "结构化经验主张，供 scripts/check_experience_conflicts.py 精确冲突初筛；只登记与卡片正文一致的主张，不替代人工审校。stance=require 表示主张该命题成立，forbid 表示反对该命题。",
+  "claims": {
+    "PROSE-006": [
+      {"subject": "sentence-pattern", "proposition": "ban-not-x-but-y", "stance": "require"},
+      {"subject": "prose-cliche", "proposition": "ban-knuckle-whiten", "stance": "require"}
+    ],
+    "DIALOG-003": [
+      {"subject": "dialogue-tag", "proposition": "ban-tone-descriptors", "stance": "require"}
+    ],
+    "STYLE-006": [
+      {"subject": "sentence-opening", "proposition": "avoid-name-action-chains", "stance": "require"}
+    ],
+    "REVIEW-008": [
+      {"subject": "revision-method", "proposition": "minimal-unique-patch", "stance": "require"}
+    ],
+    "POV-004": [
+      {"subject": "character-cognition", "proposition": "four-layer-check", "stance": "require"}
+    ],
+    "HOOK-002": [
+      {"subject": "chapter-ending", "proposition": "ban-reflection-uplift-ending", "stance": "require"}
+    ],
+    "REGISTER-001": [
+      {"subject": "prose-register", "proposition": "match-contemporary-narrative", "stance": "require"}
+    ],
+    "WORLD-001": [
+      {"subject": "continuity-check", "proposition": "snapshot-with-exact-time", "stance": "require"}
+    ],
+    "STYLE-001": [
+      {"subject": "sentence-length", "proposition": "uniform-short-sentences", "stance": "forbid"}
+    ],
+    "PACING-001": [
+      {"subject": "paragraph-rhythm", "proposition": "uniform-paragraph-density", "stance": "forbid"}
+    ],
+    "SCENE-001": [
+      {"subject": "scene-cost", "proposition": "conflict-needs-real-cost", "stance": "require"}
+    ],
+    "DIALOG-001": [
+      {"subject": "dialogue-function", "proposition": "dialogue-as-action", "stance": "require"}
+    ]
+  }
+}

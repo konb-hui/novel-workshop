@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "checked_cards": 63,
-  "cards_with_claims": 0,
-  "cards_without_claims": 63,
+  "cards_with_claims": 12,
+  "cards_without_claims": 51,
   "summary": {
     "conflicts": 0,
     "scoped_coexistence": 0,

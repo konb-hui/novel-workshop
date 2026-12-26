@@ -15,7 +15,7 @@ role: 总控与动态调度
 
 ## 需要读取的知识库
 1. `novel/manifest.json` —— 唯一状态索引。
-2. `knowledge/experience-registry.json` —— 分层经验索引（按层级加载，不整库灌入）。
+2. `knowledge/experience-registry.json` + `knowledge/experience-usage-policy.md` —— 分层经验索引与状态门槛（按层级加载，不整库灌入；`pending` 只能当待验证假设，不得当硬规则）。
 3. `skills/popular-fiction-playbook/SKILL.md` —— 核心基础手册。
 4. `reports/conflicts.json` —— 待用户确认的冲突。
 5. 仅加载被选中 Skill 的 `SKILL.md` 与其声明的知识路径。
@@ -48,6 +48,7 @@ role: 总控与动态调度
 - 动态加载：一次任务只加载必要 Skill，不每次全量加载 14 个 Skill。
 - 主辅分明：同一段文字不出现三份互相复述的审校意见。
 - 项目优先：用户确认的硬规则 > 分层经验 > 通用创作建议；PROJECT/USER 层规则不被 GLOBAL 建议覆盖。
+- 状态门槛：`active` 才可作正式指导；`conditional` 须满足条件；`pending`（当前 63 张卡全部为此）只作待验证假设，不得当硬规则或否决用户写法；`revised` 用新版本；`deprecated` 不用。`evidence_level: provisional` 不等于已验证。
 - 可验证：所有结论带章节 ID、原文定位与依据。
 
 ## 输出格式

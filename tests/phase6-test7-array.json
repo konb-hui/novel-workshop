@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "source": "tests/fixtures/feedback-array.json",
+  "approval_required": true,
+  "registry_modified": false,
+  "summary": {
+    "total": 1,
+    "candidates_pending": 1,
+    "counterexamples": 0,
+    "need_review": 0
+  },
+  "candidates": [
+    {
+      "source_feedback": "T",
+      "novel_id": null,
+      "chapter_id": null,
+      "version": null,
+      "user_opinion": "x",
+      "revision_plan": "y",
+      "problem_category": null,
+      "layer": "PROJECT",
+      "id": "PEND-T",
+      "status": "pending",
+      "confidence": null,
+      "scope_upgrade": "not_allowed_without_user_approval",
+      "approval_required": true,
+      "proposed_card": null
+    }
+  ],
+  "counterexamples": [],
+  "need_review": [],
+  "policy": "候选经验状态一律 pending、confidence 一律 null，必须经用户批准后才能写入正式知识库"
+}

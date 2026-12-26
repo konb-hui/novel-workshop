@@ -15,8 +15,27 @@ def main():
     p.add_argument("feedback")
     p.add_argument("--out", required=True)
     a = p.parse_args()
-    data = json.loads(Path(a.feedback).read_text(encoding="utf-8"))
-    items = data.get("items", data if isinstance(data, list) else [])
+    try:
+        data = json.loads(Path(a.feedback).read_text(encoding="utf-8"))
+    except json.JSONDecodeError as exc:
+        print(f"ERROR: invalid JSON in {a.feedback}: {exc}", file=sys.stderr)
+        sys.exit(1)
+    if isinstance(data, list):
+        items = data
+    elif isinstance(data, dict):
+        items = data.get("items")
+        if items is None:
+            print("ERROR: feedback object has no 'items' field", file=sys.stderr)
+            sys.exit(1)
+        if not isinstance(items, list):
+            print("ERROR: 'items' must be a JSON array", file=sys.stderr)
+            sys.exit(1)
+    else:
+        print("ERROR: feedback input must be a JSON array or object", file=sys.stderr)
+        sys.exit(1)
+    if not all(isinstance(it, dict) for it in items):
+        print("ERROR: every feedback item must be a JSON object", file=sys.stderr)
+        sys.exit(1)
     candidates, counterexamples, need_review = [], [], []
     for it in items:
         fb_id = it.get("id")

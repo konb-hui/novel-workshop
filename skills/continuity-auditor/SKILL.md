@@ -17,7 +17,7 @@ role: 连续性审校专家
 1. `novel/manifest.json` + `python scripts/validate_manifest.py`（版本一致性）。
 2. `novel/设定/设定_v20_当前.md` —— 时间线、伤势、初雪不染血、卷一红线、视角名词边界。
 3. `novel/knowledge/chapter-state-snapshots/`（阶段四建立；争议时回现行正文核实）。
-4. `novel/knowledge/foreshadowing-registry.json`、`novel/知识库/world-rules`（如存在）。
+4. `novel/knowledge/foreshadowing-registry.json`、`novel/knowledge/world-rules.md`、`novel/knowledge/redlines.md`。
 5. `experience/techniques/CONSIST-*.md`、`INFO-*.md`、`REVIEW-*.md`。
 
 ## 工作流程
