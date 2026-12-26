@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "source": "myclaw-app-review-ui",
+  "createdAt": "2026-12-26 19:39:28",
+  "reportPath": "novel/审查报告/序章v37深度复诊_5分诊断报告.md",
+  "headBefore": "fd4a19901d27eaafc49dc62d8f45caa6b59e6cf7",
+  "globalNote": "",
+  "items": [
+    {
+      "id": "DEEP-P1-01",
+      "choice": "apply",
+      "note": "",
+      "verdictText": "按建议修改"
+    },
+    {
+      "id": "DEEP-P1-02",
+      "choice": "apply",
+      "note": "同意方案甲",
+      "verdictText": "按建议修改（补充：同意方案甲）"
+    },
+    {
+      "id": "DEEP-P2-01",
+      "choice": "custom",
+      "note": "主角伤口自己愈合这个是设定吗，这个设定可能会有点突兀啊，前面从来没有铺垫过，正常人从小到大肯定有受过伤，如果他有这种体质，他早就应该知道自己异于常人",
+      "verdictText": "主角伤口自己愈合这个是设定吗，这个设定可能会有点突兀啊，前面从来没有铺垫过，正常人从小到大肯定有受过伤，如果他有这种体质，他早就应该知道自己异于常人"
+    },
+    {
+      "id": "DEEP-P2-02",
+      "choice": "apply",
+      "note": "",
+      "verdictText": "按建议修改"
+    },
+    {
+      "id": "DEEP-P2-03",
+      "choice": "apply",
+      "note": "",
+      "verdictText": "按建议修改"
+    },
+    {
+      "id": "DEEP-P2-04",
+      "choice": "apply",
+      "note": "",
+      "verdictText": "按建议修改"
+    },
+    {
+      "id": "DEEP-P2-05",
+      "choice": "apply",
+      "note": "",
+      "verdictText": "按建议修改"
+    }
+  ]
+}
