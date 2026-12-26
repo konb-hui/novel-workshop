@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "source": "myclaw-app-review-ui",
+  "createdAt": "2026-12-26 19:18:18",
+  "reportPath": "novel/审查报告/PROLOGUE_无名之火_质量审查报告_v1.md",
+  "headBefore": "c4fbfe618d40773f81cfcbd32c26a35f4f4414ee",
+  "globalNote": "",
+  "items": [
+    {
+      "id": "CL-P3-01",
+      "choice": "apply",
+      "note": "",
+      "verdictText": "按建议修改"
+    },
+    {
+      "id": "CL-P3-02",
+      "choice": "apply",
+      "note": "",
+      "verdictText": "按建议修改"
+    },
+    {
+      "id": "CL-P3-03",
+      "choice": "apply",
+      "note": "",
+      "verdictText": "按建议修改"
+    },
+    {
+      "id": "CL-P3-04",
+      "choice": "apply",
+      "note": "",
+      "verdictText": "按建议修改"
+    },
+    {
+      "id": "CL-P3-05",
+      "choice": "apply",
+      "note": "",
+      "verdictText": "按建议修改"
+    },
+    {
+      "id": "CL-P3-06",
+      "choice": "apply",
+      "note": "",
+      "verdictText": "按建议修改"
+    },
+    {
+      "id": "SC-P3-02",
+      "choice": "apply",
+      "note": "",
+      "verdictText": "按建议修改"
+    },
+    {
+      "id": "TR-CH1-01",
+      "choice": "apply",
+      "note": "",
+      "verdictText": "按建议修改"
+    },
+    {
+      "id": "TR-CH1-02",
+      "choice": "apply",
+      "note": "",
+      "verdictText": "按建议修改"
+    }
+  ]
+}
