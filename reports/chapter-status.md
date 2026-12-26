@@ -6,7 +6,7 @@
 |---|---|---|---:|---:|---:|---|
 | PROLOGUE | 无名之火 | current | 37 | 7784 | 37 | pending |
 | V1C01 | 裂缝 | current | 19 | 7588 | 19 | pending |
-| V1C02 | 看门人 | outline | — | 0 | 0 | not_written |
+| V1C02 | 门槛 | current | 1 | 7197 | 1 | pending |
 | V1C03 | 初雪再临 | outline | — | 0 | 0 | not_written |
 | V1C04 | 鸦翁 | outline | — | 0 | 0 | not_written |
 | V1C05 | 名字 | outline | — | 0 | 0 | not_written |

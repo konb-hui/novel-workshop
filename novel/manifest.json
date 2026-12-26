@@ -392,17 +392,24 @@
         {
           "id": "V1C02",
           "chapter_no": 2,
-          "title": "看门人",
-          "current_version": null,
+          "title": "门槛",
+          "current_version": 1,
           "current_version_id": null,
-          "status": "outline",
-          "file": null,
-          "outline": "POV：陈默\n目标：体质真相初揭（不坠之魂、开门烧阳寿）\n冲突/转折：灰叔警告别再开门；她（死神 POV 插）不理解自己为何放走「异物」\n章末钩子：无面王势力开始追查「活人气味」",
-          "history": [],
-          "word_count": 0,
+          "status": "current",
+          "file": "novel/正文/第02章_门槛.md",
+          "outline": "POV：陈默\n目标：体质真相初揭（不坠之魂、开门烧阳寿），只揭现实代价，不把陈默写成天选救世主\n冲突/转折：灰叔守规矩立封口令，讲清开门烧阳寿与蚀日常记忆；门缝异动试探底线；她（死神 POV 插）不理解自己为何放走「异物」\n微损耗/代价：开门烧阳寿、现实作息与社交失控、日常记忆滑落\n章末钩子：新代价账单——叫不出周宁的名字，凌晨备忘录里出现自己不记得写过的字",
+          "history": [
+            {
+              "version": 1,
+              "file": "novel/历史版本/V1C02/v01.md",
+              "created_at": "2026-12-26T02:52:22.071487Z",
+              "source": "ai_draft"
+            }
+          ],
+          "word_count": 7197,
           "word_count_basis": "正文纯汉字 U+4E00–U+9FFF，不含导出标题与元信息行",
-          "last_modified": "2026-12-22T15:42:45.553Z",
-          "review_status": "not_written",
+          "last_modified": "2026-12-26T02:52:22.071512Z",
+          "review_status": "pending",
           "db_word_count": 0
         },
         {
