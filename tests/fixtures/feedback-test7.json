@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "note": "验收测试 7 专用样本，不属于真实用户反馈记录",
+  "items": [
+    {
+      "id": "T7-001",
+      "novel_id": "forget-river",
+      "chapter_id": "PROLOGUE",
+      "version": 27,
+      "user_opinion": "「没几个人」和让座矛盾，要写完座位坐满了才让座",
+      "problem_category": "现实逻辑",
+      "revision_plan": "写日常动作前先按现实流程和常理核对，再核对字面前后",
+      "proposed_technique": "现实流程先于字面因果",
+      "user_accepted": true
+    },
+    {
+      "id": "T7-002",
+      "novel_id": "forget-river",
+      "chapter_id": "PROLOGUE",
+      "version": 30,
+      "user_opinion": "别把所有环境描写都删掉，保留雨夜氛围那段",
+      "problem_category": "文风偏好",
+      "revision_plan": "不加区分地删除环境描写",
+      "user_accepted": false
+    }
+  ]
+}

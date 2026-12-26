@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "note": "验收测试 6 专用样本，不属于正式经验库",
+  "cards": [
+    {
+      "id": "TEST-001",
+      "name": "短句优先（测试样本）",
+      "scope": {"level": "GLOBAL", "genres": []},
+      "status": "pending",
+      "confidence": null,
+      "claims": [
+        {"subject": "sentence-length", "proposition": "all-short-sentences", "stance": "require"}
+      ]
+    },
+    {
+      "id": "TEST-002",
+      "name": "禁止一律短句（测试样本）",
+      "scope": {"level": "GLOBAL", "genres": []},
+      "status": "pending",
+      "confidence": null,
+      "claims": [
+        {"subject": "sentence-length", "proposition": "all-short-sentences", "stance": "forbid"}
+      ]
+    },
+    {
+      "id": "TEST-003",
+      "name": "《忘川》对白不挂语气说明（测试样本）",
+      "scope": {"level": "PROJECT", "genres": []},
+      "status": "pending",
+      "confidence": null,
+      "claims": [
+        {"subject": "dialogue-tone-tag", "proposition": "attach-tone-tag", "stance": "forbid"}
+      ]
+    },
+    {
+      "id": "TEST-004",
+      "name": "重要情绪可加语气说明（测试样本）",
+      "scope": {"level": "GLOBAL", "genres": []},
+      "status": "pending",
+      "confidence": null,
+      "claims": [
+        {"subject": "dialogue-tone-tag", "proposition": "attach-tone-tag", "stance": "require"}
+      ]
+    }
+  ]
+}

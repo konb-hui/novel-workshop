@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "source": "tests/fixtures/feedback-test7.json",
+  "approval_required": true,
+  "registry_modified": false,
+  "summary": {
+    "total": 2,
+    "candidates_pending": 1,
+    "counterexamples": 1,
+    "need_review": 0
+  },
+  "candidates": [
+    {
+      "source_feedback": "T7-001",
+      "novel_id": "forget-river",
+      "chapter_id": "PROLOGUE",
+      "version": 27,
+      "user_opinion": "「没几个人」和让座矛盾，要写完座位坐满了才让座",
+      "revision_plan": "写日常动作前先按现实流程和常理核对，再核对字面前后",
+      "problem_category": "现实逻辑",
+      "layer": "PROJECT",
+      "id": "PEND-T7-001",
+      "status": "pending",
+      "confidence": null,
+      "scope_upgrade": "not_allowed_without_user_approval",
+      "approval_required": true,
+      "proposed_card": "现实流程先于字面因果"
+    }
+  ],
+  "counterexamples": [
+    {
+      "source_feedback": "T7-002",
+      "novel_id": "forget-river",
+      "chapter_id": "PROLOGUE",
+      "version": 30,
+      "user_opinion": "别把所有环境描写都删掉，保留雨夜氛围那段",
+      "revision_plan": "不加区分地删除环境描写",
+      "problem_category": "文风偏好",
+      "layer": "PROJECT",
+      "id": "CE-T7-002",
+      "status": "counterexample_only",
+      "promote": false,
+      "note": "用户拒绝的修改只记反面案例，不生成可推广经验"
+    }
+  ],
+  "need_review": [],
+  "policy": "候选经验状态一律 pending、confidence 一律 null，必须经用户批准后才能写入正式知识库"
+}

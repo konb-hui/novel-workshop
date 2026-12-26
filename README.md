@@ -39,8 +39,23 @@
 - `experience/techniques/` —— 63 张标准化经验卡（frontmatter 分层与状态管理）
 - `knowledge/experience-registry.json` —— 经验分层（GLOBAL / GENRE / PROJECT / USER）与状态索引
 - `经验/技法卡.md`、`经验/研究资料.md` —— 原版汇总与 33 份研究来源要点（只记链接与摘要，不转载原文）
-- `schemas/`、`scripts/`、`reports/` —— 数据结构、验证脚本与阶段报告
+- `novel/knowledge/` —— 《忘川》专项知识库：人物弧光、关系进度、悬疑图、伏笔注册表（F1–F12 / N1–N4）、世界规则索引、红线清单、叙事状态与章节状态快照
+- `skills/` —— 14 个专业 Skill：`novel-director`（总控）+ `popular-fiction-playbook` + 剧情/场景/人物/对白/叙事/世界/悬疑/语言/读者/连续性/研究共 12 个专项
+- `workflows/` —— 章节写作、章节审校、作品研究、经验验证、反馈学习五条工作流
+- `research/` —— 33 份研究来源结构化索引、5 张待批候选经验卡
+- `feedback/feedback-log.json` —— 用户反馈记录（10 条，全部 PROJECT 层）
+- `schemas/`、`scripts/`、`reports/`、`tests/` —— 数据结构、验证/恢复/冲突检查脚本、阶段报告与十项验收证据
 - `数据导出/` —— 结构化 JSON，便于换 AI 或换工具接手
+
+## 系统结构与阶段
+
+| 阶段 | 内容 | 报告 |
+|---|---|---|
+| P1 基础治理 | 唯一 `novel/manifest.json`、章节 ID（`PROLOGUE` / `V1C01`…）、56 个历史版本、63 张标准化经验卡（分层 + 状态管理）、校验脚本 | `reports/phase1-report.md` |
+| P2 五个核心 Skill | Scene Craft / Character Psychology / Developmental Editor / Beta Reader / Continuity Auditor + 可执行工作流与测试案例 | `reports/phase2-report.md` |
+| P3 总控与扩展 | Novel Director 动态调度 + 其余专项 Skill | `reports/phase3-report.md` |
+| P4 《忘川》知识库 | 关系进度、伏笔注册表、世界观规则、章节状态快照、卷一红线机检 | `reports/phase4-report.md` |
+| P5 持续学习闭环 | 研究资料结构化、候选经验、反馈记录、复盘、审批闸、经验修订与淘汰 | `reports/phase5-report.md` |
 
 ## 现行正文
 
@@ -56,4 +71,5 @@
 1. 续写前先读 `novel/manifest.json`、`novel/设定/设定_v20_当前.md` 与 `skills/popular-fiction-playbook/SKILL.md`，再读现行正文。
 2. 设定里的硬锚点、卷一红线、已确认保留项不可擅改；`reports/conflicts.json` 中的版本冲突待用户确认，不得自行覆盖。
 3. 局部返工按「草稿 → 逐条查 → 最小唯一补丁」执行，不整章润色、不凑错数。
-4. 校验命令：`python scripts/validate_manifest.py`、`python scripts/check_versions.py --report`、`python scripts/validate_references.py`。
+4. 校验命令：`python scripts/validate_manifest.py`、`python scripts/check_versions.py --report`、`python scripts/validate_references.py`、`python scripts/check_redlines.py --file <文本> --chapter <章ID>`、`python scripts/check_experience_conflicts.py --write-default`、`python scripts/restore_version.py --chapter PROLOGUE --version 36`。
+5. 反馈与经验：新反馈写入 `feedback/feedback-log.json`，候选经验默认 `pending`、`confidence: null`；未经用户批准不得改 PROJECT/USER 层硬规则或把候选升为 GLOBAL 核心规则；《忘川》红线保护见 `novel/knowledge/redlines.md`。

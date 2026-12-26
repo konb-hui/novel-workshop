@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0",
+  "validated": [],
+  "pending_candidates": [
+    "CAND-001",
+    "CAND-002",
+    "CAND-003",
+    "CAND-004",
+    "CAND-005"
+  ],
+  "rule": "候选经验必须经测试场景验证 + 用户批准后才能进入 active"
+}

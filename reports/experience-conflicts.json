@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "checked_cards": 63,
+  "cards_with_claims": 0,
+  "cards_without_claims": 63,
+  "summary": {
+    "conflicts": 0,
+    "scoped_coexistence": 0,
+    "duplicates": 0
+  },
+  "conflicts": [],
+  "scoped_coexistence": [],
+  "duplicates": [],
+  "policy": "只报告，不自动修改、废弃或覆盖任何经验卡；冲突交用户裁决"
+}

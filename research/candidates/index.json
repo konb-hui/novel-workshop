@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "total": 5,
+  "approval_required": true,
+  "cards": [
+    {
+      "id": "CAND-001",
+      "name": "现实流程先于字面因果",
+      "scope": "GLOBAL",
+      "status": "pending",
+      "confidence": null,
+      "source_feedback": [
+        "FB-002",
+        "FB-003"
+      ],
+      "summary": "写日常动作前先按现实流程核对（扫码不找零、地铁口安检非值班亭、老城区外墙无物业），再核对字面前后。"
+    },
+    {
+      "id": "CAND-002",
+      "name": "人物位置须有可见移动过程",
+      "scope": "GLOBAL",
+      "status": "pending",
+      "confidence": null,
+      "source_feedback": [
+        "FB-003"
+      ],
+      "summary": "角色从 A 点到 B 点之间若无可见过程，读者会出戏；补上可观察的过渡动作，不靠事后解释。"
+    },
+    {
+      "id": "CAND-003",
+      "name": "视角指代施动者唯一",
+      "scope": "GLOBAL",
+      "status": "pending",
+      "confidence": null,
+      "source_feedback": [
+        "FB-004"
+      ],
+      "summary": "视线扫描、动作描写的施动者与被扫对象必须明确，禁止「从他脸上过去」式双义指代。"
+    },
+    {
+      "id": "CAND-004",
+      "name": "数量词与人数对齐",
+      "scope": "GLOBAL",
+      "status": "pending",
+      "confidence": null,
+      "source_feedback": [
+        "FB-005"
+      ],
+      "summary": "「三条腿」与三人围殴冲突，改「三双脚」；数量描写须回看在场人数。"
+    },
+    {
+      "id": "CAND-005",
+      "name": "极端情境先写生理卡壳再写台词",
+      "scope": "GLOBAL",
+      "status": "pending",
+      "confidence": null,
+      "source_feedback": [
+        "FB-C04"
+      ],
+      "summary": "遭遇超常事件时先写挤不出整句、脚跟后蹬、卡住喘息，禁条理追问与旁白贴「怕」字。"
+    }
+  ]
+}

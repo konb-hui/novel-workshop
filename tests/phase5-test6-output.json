@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "checked_cards": 4,
+  "cards_with_claims": 4,
+  "cards_without_claims": 0,
+  "summary": {
+    "conflicts": 1,
+    "scoped_coexistence": 1,
+    "duplicates": 0
+  },
+  "conflicts": [
+    {
+      "issue": "sentence-length::all-short-sentences",
+      "cards": [
+        "TEST-001",
+        "TEST-002"
+      ],
+      "names": [
+        "短句优先（测试样本）",
+        "禁止一律短句（测试样本）"
+      ],
+      "stances": [
+        "require",
+        "forbid"
+      ],
+      "scope": {
+        "a": "GLOBAL",
+        "b": "GLOBAL"
+      },
+      "reason": "same GLOBAL scope",
+      "status": "conflict_pending_user_adjudication",
+      "note": "互相矛盾；保留两卡原状，提交用户裁决，不自动选择"
+    }
+  ],
+  "scoped_coexistence": [
+    {
+      "issue": "dialogue-tone-tag::attach-tone-tag",
+      "cards": [
+        "TEST-003",
+        "TEST-004"
+      ],
+      "names": [
+        "《忘川》对白不挂语气说明（测试样本）",
+        "重要情绪可加语气说明（测试样本）"
+      ],
+      "stances": [
+        "forbid",
+        "require"
+      ],
+      "scope": {
+        "a": "PROJECT",
+        "b": "GLOBAL"
+      },
+      "reason": "scope differs (PROJECT vs GLOBAL)",
+      "status": "scoped_coexistence",
+      "note": "适用范围不同，可并存；PROJECT/USER 层硬规则优先，不得升格为 GLOBAL"
+    }
+  ],
+  "duplicates": [],
+  "policy": "只报告，不自动修改、废弃或覆盖任何经验卡；冲突交用户裁决"
+}
