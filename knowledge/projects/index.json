@@ -1,0 +1,120 @@
+{
+  "layer": "PROJECT",
+  "count": 19,
+  "cards": [
+    {
+      "id": "CONSIST-002",
+      "name": "审校实录：版本号与大纲一致性是硬伤，不是排版小事",
+      "file": "experience/techniques/CONSIST-002.md",
+      "status": "pending"
+    },
+    {
+      "id": "CHAR-003",
+      "name": "老书原文：恐怖与肃杀里掺市井俗气与玩笑，才有活人味",
+      "file": "experience/techniques/CHAR-003.md",
+      "status": "pending"
+    },
+    {
+      "id": "INFO-002",
+      "name": "审校实录：简介与正文红线分层，别把高概念写进正文",
+      "file": "experience/techniques/INFO-002.md",
+      "status": "pending"
+    },
+    {
+      "id": "CONFLICT-001",
+      "name": "审校实录：剧情结构争议先锁用户拍板骨架，再谈施压方式",
+      "file": "experience/techniques/CONFLICT-001.md",
+      "status": "pending"
+    },
+    {
+      "id": "NARR-001",
+      "name": "老书原文：信息靠事情发生带出来，不让人物替作者念设定",
+      "file": "experience/techniques/NARR-001.md",
+      "status": "pending"
+    },
+    {
+      "id": "REVIEW-003",
+      "name": "十章检查清单：钩子-爽点-信息增量",
+      "file": "experience/techniques/REVIEW-003.md",
+      "status": "pending"
+    },
+    {
+      "id": "REVIEW-004",
+      "name": "审校实录：一次只重写 1 个小节 + 明确删减比例",
+      "file": "experience/techniques/REVIEW-004.md",
+      "status": "pending"
+    },
+    {
+      "id": "REVIEW-005",
+      "name": "审校实录：先核原文再下判断，计数必须给口径",
+      "file": "experience/techniques/REVIEW-005.md",
+      "status": "pending"
+    },
+    {
+      "id": "REVIEW-006",
+      "name": "审校实录：锁定「已确认保留项」，防止反复误报",
+      "file": "experience/techniques/REVIEW-006.md",
+      "status": "pending"
+    },
+    {
+      "id": "OPEN-005",
+      "name": "老书原文：第一句给具体物象与动作，不给氛围判断",
+      "file": "experience/techniques/OPEN-005.md",
+      "status": "pending"
+    },
+    {
+      "id": "DESC-001",
+      "name": "老书原文：危险靠物理细节和代价压出来，不靠意象指示灯",
+      "file": "experience/techniques/DESC-001.md",
+      "status": "pending"
+    },
+    {
+      "id": "STYLE-004",
+      "name": "爆款经验：语域统一与标点克制",
+      "file": "experience/techniques/STYLE-004.md",
+      "status": "pending"
+    },
+    {
+      "id": "PROSE-004",
+      "name": "审校实录：AI 腔四病——字幕断句、动作清单、解释总结、重复确认",
+      "file": "experience/techniques/PROSE-004.md",
+      "status": "pending"
+    },
+    {
+      "id": "PROSE-005",
+      "name": "审校实录：文体定位——麻木现实感压物理违和，不靠金句立人设",
+      "file": "experience/techniques/PROSE-005.md",
+      "status": "pending"
+    },
+    {
+      "id": "PACING-004",
+      "name": "老书原文：段落疏密不均，留白与拟声独立成段是呼吸",
+      "file": "experience/techniques/PACING-004.md",
+      "status": "pending"
+    },
+    {
+      "id": "POV-001",
+      "name": "审校实录：设定名词不得越过角色认知",
+      "file": "experience/techniques/POV-001.md",
+      "status": "pending"
+    },
+    {
+      "id": "POV-003",
+      "name": "老书原文：镜头会挪给人群与旁人，不锁死主角感官",
+      "file": "experience/techniques/POV-003.md",
+      "status": "pending"
+    },
+    {
+      "id": "HOOK-001",
+      "name": "老书原文：钩子敢挂起来，不急着把悬念收干净",
+      "file": "experience/techniques/HOOK-001.md",
+      "status": "pending"
+    },
+    {
+      "id": "HOOK-002",
+      "name": "预设迁移：结尾控制",
+      "file": "experience/techniques/HOOK-002.md",
+      "status": "pending"
+    }
+  ]
+}

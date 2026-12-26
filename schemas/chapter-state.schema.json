@@ -1,0 +1,21 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ChapterStateSnapshot",
+  "type": "object",
+  "required": ["chapter_id", "version", "story_time", "location", "characters", "known_facts", "unknown_facts", "chapter_end_state"],
+  "properties": {
+    "chapter_id": { "type": "string", "pattern": "^(PROLOGUE|V[0-9]+C[0-9]{2})$" },
+    "version": { "type": "integer" },
+    "story_time": { "type": "string" },
+    "location": { "type": "array", "items": { "type": "string" } },
+    "characters": { "type": "array", "items": { "type": "object", "required": ["name", "position", "injuries"], "properties": { "name": { "type": "string" }, "position": { "type": "string" }, "injuries": { "type": "array", "items": { "type": "string" } } } } },
+    "items": { "type": "array" },
+    "known_facts": { "type": "array", "items": { "type": "string" } },
+    "unknown_facts": { "type": "array", "items": { "type": "string" } },
+    "relationship_state": { "type": "string" },
+    "active_suspense": { "type": "array", "items": { "type": "string" } },
+    "new_information": { "type": "array", "items": { "type": "string" } },
+    "chapter_end_state": { "type": "string" },
+    "note": { "type": "string", "description": "快照只能辅助核对，争议时必须回现行正文核实" }
+  }
+}

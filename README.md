@@ -26,27 +26,34 @@
 
 ## 目录
 
+- `novel/manifest.json` —— 唯一作品状态索引（章节 ID、现行版本、历史版本路径、字数、审校状态）
 - `novel/简介.md` —— 作品简介与基本信息
 - `novel/设定/设定_v20_当前.md` —— 现行设定全文（含世界观、人物、全书架构、卷一红线、写法规矩）
 - `novel/设定/历史/` —— 设定 v1–v19 历次修订存档
 - `novel/大纲/卷纲.md`、`novel/大纲/章节大纲.md` —— 卷纲与分章大纲
-- `novel/正文/` —— 已写章节正文（仅现行定本，按章排序）
+- `novel/正文/` —— 已写章节现行定本；路径由 manifest 索引，ID 不随标题变化
+- `novel/历史版本/<章ID>/vNN.md` —— 全部 56 个正文历史版本，可访问、可恢复
 - `novel/人物表.md`、`novel/章节表.md` —— 人物档案与章节状态
 - `novel/批注记录.md` —— 逐条修改批注
 - `skills/popular-fiction-playbook/` —— 写法手册 SKILL.md v1.4.0 与 manifest
-- `经验/技法卡.md` —— 63 张技法卡
-- `经验/研究资料.md` —— 33 份研究来源与要点摘要（只记链接与摘要，不转载原文）
-- `数据导出/` —— 结构化 JSON 与版本历史，便于换 AI 或换工具接手
+- `experience/techniques/` —— 63 张标准化经验卡（frontmatter 分层与状态管理）
+- `knowledge/experience-registry.json` —— 经验分层（GLOBAL / GENRE / PROJECT / USER）与状态索引
+- `经验/技法卡.md`、`经验/研究资料.md` —— 原版汇总与 33 份研究来源要点（只记链接与摘要，不转载原文）
+- `schemas/`、`scripts/`、`reports/` —— 数据结构、验证脚本与阶段报告
+- `数据导出/` —— 结构化 JSON，便于换 AI 或换工具接手
 
 ## 现行正文
 
-| 章 | 标题 | 版本 | 字数 |
-|---|---|---|---|
-| 序章/0 | 无名之火 | v37 | 7785 |
-| 序章/1 | 裂缝 | v19 | 7591 |
+| 章 ID | 标题 | 版本 | 正文纯汉字 |
+|---|---|---|---:|
+| PROLOGUE | 无名之火 | v37 | 7784 |
+| V1C01 | 裂缝 | v19 | 7588 |
+
+> 字数口径：正文纯汉字 U+4E00–U+9FFF，不含导出标题与元信息行；与 App 数据库旧计数的差异记在 `reports/wordcount-diff.json`。
 
 ## 接手须知
 
-1. 续写前先读 `novel/设定/设定_v20_当前.md` 与 `skills/popular-fiction-playbook/SKILL.md`，再读现行正文。
-2. 设定里的硬锚点、卷一红线、已确认保留项不可擅改。
+1. 续写前先读 `novel/manifest.json`、`novel/设定/设定_v20_当前.md` 与 `skills/popular-fiction-playbook/SKILL.md`，再读现行正文。
+2. 设定里的硬锚点、卷一红线、已确认保留项不可擅改；`reports/conflicts.json` 中的版本冲突待用户确认，不得自行覆盖。
 3. 局部返工按「草稿 → 逐条查 → 最小唯一补丁」执行，不整章润色、不凑错数。
+4. 校验命令：`python scripts/validate_manifest.py`、`python scripts/check_versions.py --report`、`python scripts/validate_references.py`。

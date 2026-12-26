@@ -1,0 +1,615 @@
+{
+  "schema_version": "1.0",
+  "novel_id": "forget-river",
+  "title": "忘川",
+  "genre": "都市异能 × 地狱奇幻 × 虐恋救赎",
+  "status": "writing",
+  "summary": "她是冥狱最凶的「死神」——银发如雪，一柄从不染血的初雪刀，令万魔闻风丧胆。但她不知道，自己身上背着一个诅咒：一旦真心爱上一个人，记忆便会彻底焚毁，只留下唯一的使命——杀光所有恶魔。\n\n他是人间最普通的上班族陈默，平凡到没有任何人记得他的名字。某夜，强烈的心绪撬开墙缝里那道只有他能看见的裂缝，他阴差阳错跌进地狱，一头撞进她的猎场。\n\n一个记不住任何人的她，一个没有人记得的他。\n\n当她在刀锋落下前第一次「慢半拍」，当她在某场火里彻底忘掉他——他成了这世上唯一知道真相的人，也成了唯一能让她被记住的人。\n\n「你记不起来的时候，我替你记得。」\n\n为了让她想起自己是谁，他必须走进地狱的最深处，走向那道连恶魔都不敢回望的门。",
+  "current_setting_version": "20",
+  "current_setting_file": "novel/设定/设定_v20_当前.md",
+  "skill_version": "popular-fiction-playbook@1.4.0",
+  "id_scheme": {
+    "prologue": "PROLOGUE",
+    "chapter": "V{卷号}C{章号两位}",
+    "immutable": true
+  },
+  "volumes": [
+    {
+      "id": "V1",
+      "title": "初雪",
+      "source_outline": "novel/大纲/卷纲.md",
+      "chapters": [
+        {
+          "id": "PROLOGUE",
+          "chapter_no": 0,
+          "title": "无名之火",
+          "current_version": 37,
+          "current_version_id": "46ba1033-eff8-49a5-b833-5a02dc06152c",
+          "status": "current",
+          "file": "novel/正文/序章_无名之火.md",
+          "outline": "POV：陈默（主）→死神\n目标：阴差阳错开门、首次相遇、立死神立男主（序章已定稿）\n冲突/转折：坠落冥狱、误判敌对、刀架脖颈、放走\n章末钩子：她第一次「慢半拍」；「汐」；裂缝重新发光",
+          "history": [
+            {
+              "version": 1,
+              "file": "novel/历史版本/PROLOGUE/v01.md",
+              "created_at": "2026-12-22T15:42:45.609Z",
+              "source": "user_edit"
+            },
+            {
+              "version": 2,
+              "file": "novel/历史版本/PROLOGUE/v02.md",
+              "created_at": "2026-12-22T16:30:44.137Z",
+              "source": "ai_restructure"
+            },
+            {
+              "version": 3,
+              "file": "novel/历史版本/PROLOGUE/v03.md",
+              "created_at": "2026-12-23T01:09:29.723Z",
+              "source": "ai_restructure"
+            },
+            {
+              "version": 4,
+              "file": "novel/历史版本/PROLOGUE/v04.md",
+              "created_at": "2026-12-23T11:37:24.409Z",
+              "source": "ai_restructure"
+            },
+            {
+              "version": 5,
+              "file": "novel/历史版本/PROLOGUE/v05.md",
+              "created_at": "2026-12-23T14:16:43.312Z",
+              "source": "ai_restructure"
+            },
+            {
+              "version": 6,
+              "file": "novel/历史版本/PROLOGUE/v06.md",
+              "created_at": "2026-12-23T14:20:05.136Z",
+              "source": "ai_restructure"
+            },
+            {
+              "version": 7,
+              "file": "novel/历史版本/PROLOGUE/v07.md",
+              "created_at": "2026-12-23T14:22:52.738Z",
+              "source": "ai_local"
+            },
+            {
+              "version": 8,
+              "file": "novel/历史版本/PROLOGUE/v08.md",
+              "created_at": "2026-12-23T15:26:46.026Z",
+              "source": "ai_consistency_fix"
+            },
+            {
+              "version": 9,
+              "file": "novel/历史版本/PROLOGUE/v09.md",
+              "created_at": "2026-12-24T14:56:47.162Z",
+              "source": "ai_restructure"
+            },
+            {
+              "version": 10,
+              "file": "novel/历史版本/PROLOGUE/v10.md",
+              "created_at": "2026-12-24T15:52:21.029Z",
+              "source": "ai_continuity"
+            },
+            {
+              "version": 11,
+              "file": "novel/历史版本/PROLOGUE/v11.md",
+              "created_at": "2026-12-24T16:12:11.348Z",
+              "source": "ai_local"
+            },
+            {
+              "version": 12,
+              "file": "novel/历史版本/PROLOGUE/v12.md",
+              "created_at": "2026-12-24T16:46:48.693Z",
+              "source": "ai_local"
+            },
+            {
+              "version": 13,
+              "file": "novel/历史版本/PROLOGUE/v13.md",
+              "created_at": "2026-12-24T16:48:44.688Z",
+              "source": "ai_local"
+            },
+            {
+              "version": 14,
+              "file": "novel/历史版本/PROLOGUE/v14.md",
+              "created_at": "2026-12-24T16:53:22.434Z",
+              "source": "ai_local"
+            },
+            {
+              "version": 15,
+              "file": "novel/历史版本/PROLOGUE/v15.md",
+              "created_at": "2026-12-24T17:03:18.260Z",
+              "source": "manual"
+            },
+            {
+              "version": 16,
+              "file": "novel/历史版本/PROLOGUE/v16.md",
+              "created_at": "2026-12-25T13:58:45.750Z",
+              "source": "ai_local"
+            },
+            {
+              "version": 17,
+              "file": "novel/历史版本/PROLOGUE/v17.md",
+              "created_at": "2026-12-25T14:25:23.182Z",
+              "source": "ai_continuity"
+            },
+            {
+              "version": 18,
+              "file": "novel/历史版本/PROLOGUE/v18.md",
+              "created_at": "2026-12-25T14:51:20.663Z",
+              "source": "ai_continuity"
+            },
+            {
+              "version": 19,
+              "file": "novel/历史版本/PROLOGUE/v19.md",
+              "created_at": "2026-12-25T14:59:15.294Z",
+              "source": "ai_style"
+            },
+            {
+              "version": 20,
+              "file": "novel/历史版本/PROLOGUE/v20.md",
+              "created_at": "2026-12-25T15:06:58.005Z",
+              "source": "ai_style"
+            },
+            {
+              "version": 21,
+              "file": "novel/历史版本/PROLOGUE/v21.md",
+              "created_at": "2026-12-25T15:13:04.517Z",
+              "source": "ai_style"
+            },
+            {
+              "version": 22,
+              "file": "novel/历史版本/PROLOGUE/v22.md",
+              "created_at": "2026-12-25T15:17:21.789Z",
+              "source": "ai_style"
+            },
+            {
+              "version": 23,
+              "file": "novel/历史版本/PROLOGUE/v23.md",
+              "created_at": "2026-12-25T15:27:18.555Z",
+              "source": "ai_polish"
+            },
+            {
+              "version": 24,
+              "file": "novel/历史版本/PROLOGUE/v24.md",
+              "created_at": "2026-12-25T15:49:46.000Z",
+              "source": "experience-rewrite"
+            },
+            {
+              "version": 25,
+              "file": "novel/历史版本/PROLOGUE/v25.md",
+              "created_at": "2026-12-25T16:23:03.119Z",
+              "source": "user_edit"
+            },
+            {
+              "version": 26,
+              "file": "novel/历史版本/PROLOGUE/v26.md",
+              "created_at": "2026-12-25T16:27:47.371Z",
+              "source": "user_edit"
+            },
+            {
+              "version": 27,
+              "file": "novel/历史版本/PROLOGUE/v27.md",
+              "created_at": "2026-12-25T16:37:30.794Z",
+              "source": "user_edit"
+            },
+            {
+              "version": 28,
+              "file": "novel/历史版本/PROLOGUE/v28.md",
+              "created_at": "2026-12-25T16:41:21.517Z",
+              "source": "user_edit"
+            },
+            {
+              "version": 29,
+              "file": "novel/历史版本/PROLOGUE/v29.md",
+              "created_at": "2026-12-25T16:42:05.777Z",
+              "source": "user_edit"
+            },
+            {
+              "version": 30,
+              "file": "novel/历史版本/PROLOGUE/v30.md",
+              "created_at": "2026-12-25T16:48:25.730Z",
+              "source": "user_edit"
+            },
+            {
+              "version": 31,
+              "file": "novel/历史版本/PROLOGUE/v31.md",
+              "created_at": "2026-12-25T16:48:35.604Z",
+              "source": "user_edit"
+            },
+            {
+              "version": 32,
+              "file": "novel/历史版本/PROLOGUE/v32.md",
+              "created_at": "2026-12-25T16:52:06.514Z",
+              "source": "user_edit"
+            },
+            {
+              "version": 33,
+              "file": "novel/历史版本/PROLOGUE/v33.md",
+              "created_at": "2026-12-25T16:53:06.704Z",
+              "source": "user_edit"
+            },
+            {
+              "version": 34,
+              "file": "novel/历史版本/PROLOGUE/v34.md",
+              "created_at": "2026-12-25T16:53:29.534Z",
+              "source": "user_edit"
+            },
+            {
+              "version": 35,
+              "file": "novel/历史版本/PROLOGUE/v35.md",
+              "created_at": "2026-12-25T16:56:19.852Z",
+              "source": "user_edit"
+            },
+            {
+              "version": 36,
+              "file": "novel/历史版本/PROLOGUE/v36.md",
+              "created_at": "2026-12-25T17:15:45.830Z",
+              "source": "user_edit"
+            },
+            {
+              "version": 37,
+              "file": "novel/历史版本/PROLOGUE/v37.md",
+              "created_at": "2026-12-26T01:03:43.899Z",
+              "source": "user_edit"
+            }
+          ],
+          "word_count": 7784,
+          "word_count_basis": "正文纯汉字 U+4E00–U+9FFF，不含导出标题与元信息行",
+          "last_modified": "2026-12-26T01:03:43.899Z",
+          "review_status": "pending",
+          "db_word_count": 7785
+        },
+        {
+          "id": "V1C01",
+          "chapter_no": 1,
+          "title": "裂缝",
+          "current_version": 19,
+          "current_version_id": "37b9cf5f-3fb0-4449-a334-c01e262295a6",
+          "status": "current",
+          "file": "novel/正文/第01章_裂缝.md",
+          "outline": "POV：陈默\n目标：确认「这不是梦」\n冲突/转折：跨过裂缝回到人间，裂缝跟到出租屋墙上、左腕疤发烫\n章末钩子：灰叔出现在他门口",
+          "history": [
+            {
+              "version": 1,
+              "file": "novel/历史版本/V1C01/v01.md",
+              "created_at": "2026-12-22T15:42:45.626Z",
+              "source": "user_edit"
+            },
+            {
+              "version": 2,
+              "file": "novel/历史版本/V1C01/v02.md",
+              "created_at": "2026-12-22T16:30:44.181Z",
+              "source": "ai_restructure"
+            },
+            {
+              "version": 3,
+              "file": "novel/历史版本/V1C01/v03.md",
+              "created_at": "2026-12-23T01:09:29.739Z",
+              "source": "ai_restructure"
+            },
+            {
+              "version": 4,
+              "file": "novel/历史版本/V1C01/v04.md",
+              "created_at": "2026-12-23T11:37:24.409Z",
+              "source": "ai_restructure"
+            },
+            {
+              "version": 5,
+              "file": "novel/历史版本/V1C01/v05.md",
+              "created_at": "2026-12-23T14:16:43.312Z",
+              "source": "ai_restructure"
+            },
+            {
+              "version": 6,
+              "file": "novel/历史版本/V1C01/v06.md",
+              "created_at": "2026-12-23T15:27:44.698Z",
+              "source": "ai_consistency_fix"
+            },
+            {
+              "version": 7,
+              "file": "novel/历史版本/V1C01/v07.md",
+              "created_at": "2026-12-24T14:56:47.185Z",
+              "source": "ai_restructure"
+            },
+            {
+              "version": 8,
+              "file": "novel/历史版本/V1C01/v08.md",
+              "created_at": "2026-12-24T15:52:21.068Z",
+              "source": "ai_continuity"
+            },
+            {
+              "version": 9,
+              "file": "novel/历史版本/V1C01/v09.md",
+              "created_at": "2026-12-25T14:25:23.254Z",
+              "source": "ai_continuity"
+            },
+            {
+              "version": 10,
+              "file": "novel/历史版本/V1C01/v10.md",
+              "created_at": "2026-12-25T14:39:12.261Z",
+              "source": "ai_continuity"
+            },
+            {
+              "version": 11,
+              "file": "novel/历史版本/V1C01/v11.md",
+              "created_at": "2026-12-25T14:51:20.663Z",
+              "source": "ai_continuity"
+            },
+            {
+              "version": 12,
+              "file": "novel/历史版本/V1C01/v12.md",
+              "created_at": "2026-12-25T15:13:04.517Z",
+              "source": "ai_style"
+            },
+            {
+              "version": 13,
+              "file": "novel/历史版本/V1C01/v13.md",
+              "created_at": "2026-12-25T15:17:21.789Z",
+              "source": "ai_style"
+            },
+            {
+              "version": 14,
+              "file": "novel/历史版本/V1C01/v14.md",
+              "created_at": "2026-12-25T15:27:18.555Z",
+              "source": "ai_polish"
+            },
+            {
+              "version": 15,
+              "file": "novel/历史版本/V1C01/v15.md",
+              "created_at": "2026-12-25T15:49:46.000Z",
+              "source": "experience-rewrite"
+            },
+            {
+              "version": 16,
+              "file": "novel/历史版本/V1C01/v16.md",
+              "created_at": "2026-12-25T16:27:47.458Z",
+              "source": "user_edit"
+            },
+            {
+              "version": 17,
+              "file": "novel/历史版本/V1C01/v17.md",
+              "created_at": "2026-12-25T16:41:14.881Z",
+              "source": "user_edit"
+            },
+            {
+              "version": 18,
+              "file": "novel/历史版本/V1C01/v18.md",
+              "created_at": "2026-12-25T16:52:06.583Z",
+              "source": "user_edit"
+            },
+            {
+              "version": 19,
+              "file": "novel/历史版本/V1C01/v19.md",
+              "created_at": "2026-12-25T16:53:06.736Z",
+              "source": "user_edit"
+            }
+          ],
+          "word_count": 7588,
+          "word_count_basis": "正文纯汉字 U+4E00–U+9FFF，不含导出标题与元信息行",
+          "last_modified": "2026-12-25T16:53:06.736Z",
+          "review_status": "pending",
+          "db_word_count": 7591
+        },
+        {
+          "id": "V1C02",
+          "chapter_no": 2,
+          "title": "看门人",
+          "current_version": null,
+          "current_version_id": null,
+          "status": "outline",
+          "file": null,
+          "outline": "POV：陈默\n目标：体质真相初揭（不坠之魂、开门烧阳寿）\n冲突/转折：灰叔警告别再开门；她（死神 POV 插）不理解自己为何放走「异物」\n章末钩子：无面王势力开始追查「活人气味」",
+          "history": [],
+          "word_count": 0,
+          "word_count_basis": "正文纯汉字 U+4E00–U+9FFF，不含导出标题与元信息行",
+          "last_modified": "2026-12-22T15:42:45.553Z",
+          "review_status": "not_written",
+          "db_word_count": 0
+        },
+        {
+          "id": "V1C03",
+          "chapter_no": 3,
+          "title": "初雪再临",
+          "current_version": null,
+          "current_version_id": null,
+          "status": "outline",
+          "file": null,
+          "outline": "POV：双\n目标：被迫首次同行（杂魔渗漏到人间伤人）\n冲突/转折：她处理杂魔、他近距离观察她（记不得名字、只记得使命）\n章末钩子：他给她起了个临时称呼",
+          "history": [],
+          "word_count": 0,
+          "word_count_basis": "正文纯汉字 U+4E00–U+9FFF，不含导出标题与元信息行",
+          "last_modified": "2026-12-22T15:42:45.556Z",
+          "review_status": "not_written",
+          "db_word_count": 0
+        },
+        {
+          "id": "V1C04",
+          "chapter_no": 4,
+          "title": "鸦翁",
+          "current_version": null,
+          "current_version_id": null,
+          "status": "outline",
+          "file": null,
+          "outline": "POV：陈默\n目标：冥狱引路人登场、铺垫死神传闻\n冲突/转折：鸦翁「听说过」诅咒传闻，真假未定；暗示「门不是第一次为他开」\n章末钩子：「你不是第一次来。」",
+          "history": [],
+          "word_count": 0,
+          "word_count_basis": "正文纯汉字 U+4E00–U+9FFF，不含导出标题与元信息行",
+          "last_modified": "2026-12-22T15:42:45.559Z",
+          "review_status": "not_written",
+          "db_word_count": 0
+        },
+        {
+          "id": "V1C05",
+          "chapter_no": 5,
+          "title": "名字",
+          "current_version": null,
+          "current_version_id": null,
+          "status": "outline",
+          "file": null,
+          "outline": "POV：双\n目标：合作试探、关系松动\n冲突/转折：他开始记录她的一切（笔记本）；她问不出名字\n章末钩子：她在战斗间歇无意识哼出一个音节「汐」",
+          "history": [],
+          "word_count": 0,
+          "word_count_basis": "正文纯汉字 U+4E00–U+9FFF，不含导出标题与元信息行",
+          "last_modified": "2026-12-22T15:42:45.562Z",
+          "review_status": "not_written",
+          "db_word_count": 0
+        },
+        {
+          "id": "V1C06",
+          "chapter_no": 6,
+          "title": "人间",
+          "current_version": null,
+          "current_version_id": null,
+          "status": "outline",
+          "file": null,
+          "outline": "POV：双\n目标：自愿来人间体验普通人生活，好感↑\n冲突/转折：她对人间的陌生与好奇（收集旧物却没见过人间）；他笨拙地介绍；她第一次「想再看一次」\n章末钩子：裂缝在墙根蠕动；她站在原地，第一次「想再走一次来时的路」",
+          "history": [],
+          "word_count": 0,
+          "word_count_basis": "正文纯汉字 U+4E00–U+9FFF，不含导出标题与元信息行",
+          "last_modified": "2026-12-22T15:42:45.565Z",
+          "review_status": "not_written",
+          "db_word_count": 0
+        },
+        {
+          "id": "V1C07",
+          "chapter_no": 7,
+          "title": "血",
+          "current_version": null,
+          "current_version_id": null,
+          "status": "outline",
+          "file": null,
+          "outline": "POV：双\n目标：恶魔借裂缝入人间、并肩战斗、她为护他受伤、逃回地狱\n冲突/转折：大魔要活捉他（H4 种子）；她的慢半拍；他第一次见她流血倒下\n章末钩子：她抓着他跌回裂缝；门合拢前，大魔记住了「人间」",
+          "history": [],
+          "word_count": 0,
+          "word_count_basis": "正文纯汉字 U+4E00–U+9FFF，不含导出标题与元信息行",
+          "last_modified": "2026-12-22T15:42:45.588Z",
+          "review_status": "not_written",
+          "db_word_count": 0
+        },
+        {
+          "id": "V1C08",
+          "chapter_no": 8,
+          "title": "授刃",
+          "current_version": null,
+          "current_version_id": null,
+          "status": "outline",
+          "file": null,
+          "outline": "POV：双\n目标：他求她教战斗；她拒绝→他坚持；教习中好感升温\n冲突/转折：他的动机=不想再拖累她/想护她；她第一次被人「拼命想保护」；他第一次接住她的招式\n章末钩子：她怔住的一瞬；他说「我想学会，护住你」（不越界，非告白）",
+          "history": [],
+          "word_count": 0,
+          "word_count_basis": "正文纯汉字 U+4E00–U+9FFF，不含导出标题与元信息行",
+          "last_modified": "2026-12-22T15:42:45.592Z",
+          "review_status": "not_written",
+          "db_word_count": 0
+        },
+        {
+          "id": "V1C09",
+          "chapter_no": 9,
+          "title": "无面王",
+          "current_version": null,
+          "current_version_id": null,
+          "status": "outline",
+          "file": null,
+          "outline": "POV：双\n目标：H4 第一次成型（借他撕封印）\n冲突/转折：无面王麾下大魔大规模猎杀「活人」，他成冥狱公敌\n章末钩子：门的两端同时出现裂缝",
+          "history": [],
+          "word_count": 0,
+          "word_count_basis": "正文纯汉字 U+4E00–U+9FFF，不含导出标题与元信息行",
+          "last_modified": "2026-12-22T15:42:45.594Z",
+          "review_status": "not_written",
+          "db_word_count": 0
+        },
+        {
+          "id": "V1C10",
+          "chapter_no": 10,
+          "title": "代价",
+          "current_version": null,
+          "current_version_id": null,
+          "status": "outline",
+          "file": null,
+          "outline": "POV：双\n目标：开门代价具象化（烧阳寿、蚀情绪记忆）\n冲突/转折：他出现白发与短暂记忆空白；她第一次问「你也会忘吗」\n章末钩子：她第一次问关于遗忘的问题",
+          "history": [],
+          "word_count": 0,
+          "word_count_basis": "正文纯汉字 U+4E00–U+9FFF，不含导出标题与元信息行",
+          "last_modified": "2026-12-22T15:42:45.597Z",
+          "review_status": "not_written",
+          "db_word_count": 0
+        },
+        {
+          "id": "V1C11",
+          "chapter_no": 11,
+          "title": "灰叔之死",
+          "current_version": null,
+          "current_version_id": null,
+          "status": "outline",
+          "file": null,
+          "outline": "POV：陈默\n目标：人间线危机、体质来历断线\n冲突/转折：灰叔被掳/重伤，临别半句「你不是第一个……」\n章末钩子：答案断在半句",
+          "history": [],
+          "word_count": 0,
+          "word_count_basis": "正文纯汉字 U+4E00–U+9FFF，不含导出标题与元信息行",
+          "last_modified": "2026-12-22T15:42:45.600Z",
+          "review_status": "not_written",
+          "db_word_count": 0
+        },
+        {
+          "id": "V1C12",
+          "chapter_no": 12,
+          "title": "锚",
+          "current_version": null,
+          "current_version_id": null,
+          "status": "outline",
+          "file": null,
+          "outline": "POV：双\n目标：依赖守护成型\n冲突/转折：他凭不坠之魂当「清场锚」，第一次真帮上忙\n章末钩子：她握住他左腕旧疤，问「这是什么」",
+          "history": [],
+          "word_count": 0,
+          "word_count_basis": "正文纯汉字 U+4E00–U+9FFF，不含导出标题与元信息行",
+          "last_modified": "2026-12-22T15:42:45.603Z",
+          "review_status": "not_written",
+          "db_word_count": 0
+        },
+        {
+          "id": "V1C13",
+          "chapter_no": 13,
+          "title": "回头",
+          "current_version": null,
+          "current_version_id": null,
+          "status": "outline",
+          "file": null,
+          "outline": "POV：双\n目标：卷一落点\n冲突/转折：无面王威胁暂解、门复稳；她该回归猎杀循环却「回头」了\n章末钩子：「那……我原来，是谁？」+ 无名渊底一声回响",
+          "history": [],
+          "word_count": 0,
+          "word_count_basis": "正文纯汉字 U+4E00–U+9FFF，不含导出标题与元信息行",
+          "last_modified": "2026-12-22T15:42:45.606Z",
+          "review_status": "not_written",
+          "db_word_count": 0
+        }
+      ]
+    },
+    {
+      "id": "V2",
+      "title": "焚忆",
+      "status": "planned",
+      "source_outline": "novel/大纲/卷纲.md",
+      "chapters": []
+    },
+    {
+      "id": "V3",
+      "title": "无名",
+      "status": "planned",
+      "source_outline": "novel/大纲/卷纲.md",
+      "chapters": []
+    },
+    {
+      "id": "V4",
+      "title": "归途",
+      "status": "planned",
+      "source_outline": "novel/大纲/卷纲.md",
+      "chapters": []
+    }
+  ],
+  "chapter_count": {
+    "written": 2,
+    "outlined": 14,
+    "total_versions": 56
+  },
+  "conflicts": [],
+  "generated_at": "2026-12-26T02:21:38.722Z"
+}

@@ -1,0 +1,258 @@
+{
+  "layer": "GLOBAL",
+  "count": 42,
+  "cards": [
+    {
+      "id": "CONSIST-001",
+      "name": "三层知识边界与改旧章级联",
+      "file": "experience/techniques/CONSIST-001.md",
+      "status": "pending"
+    },
+    {
+      "id": "CHAR-001",
+      "name": "人设反差 + 起点终点 + 人物亮点",
+      "file": "experience/techniques/CHAR-001.md",
+      "status": "pending"
+    },
+    {
+      "id": "CHAR-002",
+      "name": "反派座次与智商决定主角含金量",
+      "file": "experience/techniques/CHAR-002.md",
+      "status": "pending"
+    },
+    {
+      "id": "CHAR-004",
+      "name": "语言指纹与无用细节",
+      "file": "experience/techniques/CHAR-004.md",
+      "status": "pending"
+    },
+    {
+      "id": "FORESHADOW-001",
+      "name": "伏笔闭环与到期扫描",
+      "file": "experience/techniques/FORESHADOW-001.md",
+      "status": "pending"
+    },
+    {
+      "id": "INFO-001",
+      "name": "信息量控制节奏：一个梗分阶段喂",
+      "file": "experience/techniques/INFO-001.md",
+      "status": "pending"
+    },
+    {
+      "id": "CONFLICT-002",
+      "name": "核心梗=能反复制造有效冲突的矛盾引擎",
+      "file": "experience/techniques/CONFLICT-002.md",
+      "status": "pending"
+    },
+    {
+      "id": "SCENE-001",
+      "name": "爆款经验：场景锚点与冲突代价",
+      "file": "experience/techniques/SCENE-001.md",
+      "status": "pending"
+    },
+    {
+      "id": "REVIEW-001",
+      "name": "三层诊断：表达、用笔、故事逻辑",
+      "file": "experience/techniques/REVIEW-001.md",
+      "status": "pending"
+    },
+    {
+      "id": "REVIEW-002",
+      "name": "保护清单与删除上限",
+      "file": "experience/techniques/REVIEW-002.md",
+      "status": "pending"
+    },
+    {
+      "id": "REVIEW-007",
+      "name": "确定性预检与前后对照指标",
+      "file": "experience/techniques/REVIEW-007.md",
+      "status": "pending"
+    },
+    {
+      "id": "REVIEW-008",
+      "name": "预设迁移：逐段草稿→逐条查→最小唯一补丁",
+      "file": "experience/techniques/REVIEW-008.md",
+      "status": "pending"
+    },
+    {
+      "id": "DIALOG-001",
+      "name": "爆款经验：对白是动作，不是信息汇报",
+      "file": "experience/techniques/DIALOG-001.md",
+      "status": "pending"
+    },
+    {
+      "id": "DIALOG-002",
+      "name": "老书原文：台词带身份，一句话立人，不靠旁白介绍",
+      "file": "experience/techniques/DIALOG-002.md",
+      "status": "pending"
+    },
+    {
+      "id": "DIALOG-003",
+      "name": "预设迁移：对白不挂声音、语气、情绪说明",
+      "file": "experience/techniques/DIALOG-003.md",
+      "status": "pending"
+    },
+    {
+      "id": "OPEN-001",
+      "name": "开篇1000字三要素",
+      "file": "experience/techniques/OPEN-001.md",
+      "status": "pending"
+    },
+    {
+      "id": "OPEN-002",
+      "name": "开篇钩四型：硬悬疑 / 人设 / 脑洞 / 复仇目标",
+      "file": "experience/techniques/OPEN-002.md",
+      "status": "pending"
+    },
+    {
+      "id": "OPEN-003",
+      "name": "文案200字四要素",
+      "file": "experience/techniques/OPEN-003.md",
+      "status": "pending"
+    },
+    {
+      "id": "OPEN-004",
+      "name": "爆款经验：钩子公式不能替代具体描写力",
+      "file": "experience/techniques/OPEN-004.md",
+      "status": "pending"
+    },
+    {
+      "id": "OPEN-006",
+      "name": "黄金三章分工法",
+      "file": "experience/techniques/OPEN-006.md",
+      "status": "pending"
+    },
+    {
+      "id": "EMOTION-001",
+      "name": "张弛交替：燃暖并行，高压后给呼吸口",
+      "file": "experience/techniques/EMOTION-001.md",
+      "status": "pending"
+    },
+    {
+      "id": "STYLE-001",
+      "name": "爆款经验：先治电报体，再谈套词",
+      "file": "experience/techniques/STYLE-001.md",
+      "status": "pending"
+    },
+    {
+      "id": "STYLE-002",
+      "name": "爆款经验：具象细节压过比喻与拔高",
+      "file": "experience/techniques/STYLE-002.md",
+      "status": "pending"
+    },
+    {
+      "id": "STYLE-003",
+      "name": "爆款经验：情绪外化为生理反应与决定",
+      "file": "experience/techniques/STYLE-003.md",
+      "status": "pending"
+    },
+    {
+      "id": "STYLE-005",
+      "name": "老书原文：说书人插话打破句长匀速，冷感不靠字幕断句",
+      "file": "experience/techniques/STYLE-005.md",
+      "status": "pending"
+    },
+    {
+      "id": "STYLE-006",
+      "name": "预设迁移：减少「角色名／代词 + 动作」连续起句",
+      "file": "experience/techniques/STYLE-006.md",
+      "status": "pending"
+    },
+    {
+      "id": "PROSE-001",
+      "name": "七类 AI 味病征与改稿顺序",
+      "file": "experience/techniques/PROSE-001.md",
+      "status": "pending"
+    },
+    {
+      "id": "PROSE-002",
+      "name": "具体描写力胜过模板",
+      "file": "experience/techniques/PROSE-002.md",
+      "status": "pending"
+    },
+    {
+      "id": "PROSE-003",
+      "name": "去AI味：删报告腔与空泛抒情",
+      "file": "experience/techniques/PROSE-003.md",
+      "status": "pending"
+    },
+    {
+      "id": "PROSE-006",
+      "name": "预设迁移：禁「不是X，而是Y」与「指节泛白」",
+      "file": "experience/techniques/PROSE-006.md",
+      "status": "pending"
+    },
+    {
+      "id": "END-001",
+      "name": "章末断章：把结果放到下一章开头",
+      "file": "experience/techniques/END-001.md",
+      "status": "pending"
+    },
+    {
+      "id": "CHSTRUCT-001",
+      "name": "Open-Turn-Close 三拍章",
+      "file": "experience/techniques/CHSTRUCT-001.md",
+      "status": "pending"
+    },
+    {
+      "id": "CHSTRUCT-002",
+      "name": "起承转合单章法",
+      "file": "experience/techniques/CHSTRUCT-002.md",
+      "status": "pending"
+    },
+    {
+      "id": "STRUCT-001",
+      "name": "爆款经验：不写完整四段闭环",
+      "file": "experience/techniques/STRUCT-001.md",
+      "status": "pending"
+    },
+    {
+      "id": "PACING-001",
+      "name": "爆款经验：信息密度必须疏密不均",
+      "file": "experience/techniques/PACING-001.md",
+      "status": "pending"
+    },
+    {
+      "id": "PACING-002",
+      "name": "番茄式看点密度公式",
+      "file": "experience/techniques/PACING-002.md",
+      "status": "pending"
+    },
+    {
+      "id": "PACING-003",
+      "name": "百万字长篇前30万字节奏骨架",
+      "file": "experience/techniques/PACING-003.md",
+      "status": "pending"
+    },
+    {
+      "id": "PACING-005",
+      "name": "黄金节奏点四问",
+      "file": "experience/techniques/PACING-005.md",
+      "status": "pending"
+    },
+    {
+      "id": "POV-002",
+      "name": "第一人称吐槽要长在人格里",
+      "file": "experience/techniques/POV-002.md",
+      "status": "pending"
+    },
+    {
+      "id": "POV-004",
+      "name": "预设迁移：角色认知分四层核查",
+      "file": "experience/techniques/POV-004.md",
+      "status": "pending"
+    },
+    {
+      "id": "WORLD-001",
+      "name": "预设迁移：状态快照供续写校时",
+      "file": "experience/techniques/WORLD-001.md",
+      "status": "pending"
+    },
+    {
+      "id": "REGISTER-001",
+      "name": "预设迁移：指令与正文语体解耦",
+      "file": "experience/techniques/REGISTER-001.md",
+      "status": "pending"
+    }
+  ]
+}

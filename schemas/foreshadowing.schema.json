@@ -1,0 +1,17 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ForeshadowingRecord",
+  "type": "object",
+  "required": ["id", "first_chapter_id", "surface_meaning", "hidden_meaning", "reader_hypothesis", "author_answer", "planned_payoff", "status"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^(F|N)[0-9]+$" },
+    "first_chapter_id": { "type": "string", "pattern": "^(PROLOGUE|V[0-9]+C[0-9]{2})$" },
+    "surface_meaning": { "type": "string" },
+    "hidden_meaning": { "type": "string" },
+    "reader_hypothesis": { "type": "string" },
+    "author_answer": { "type": "string" },
+    "planned_payoff": { "type": "array", "items": { "type": "object", "required": ["chapter_id", "note"], "properties": { "chapter_id": { "type": "string" }, "note": { "type": "string" } } } },
+    "status": { "type": "string", "enum": ["planted", "developing", "paid_off", "invalidated", "pending_confirmation"] },
+    "leak_check": { "type": "boolean", "description": "当前章节是否提前泄漏答案" }
+  }
+}

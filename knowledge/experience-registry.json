@@ -1,0 +1,1721 @@
+{
+  "schema_version": "1.0",
+  "total": 63,
+  "layers": {
+    "GLOBAL": 42,
+    "GENRE": 2,
+    "PROJECT": 19,
+    "USER": 0
+  },
+  "statuses": {
+    "pending": 63
+  },
+  "conflicts": [],
+  "cards": [
+    {
+      "id": "CONSIST-001",
+      "name": "三层知识边界与改旧章级联",
+      "category": {
+        "original": "一致性",
+        "code": "consist"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T23:06:40.000Z",
+      "file": "experience/techniques/CONSIST-001.md",
+      "original_category": "一致性",
+      "applicable": null
+    },
+    {
+      "id": "CONSIST-002",
+      "name": "审校实录：版本号与大纲一致性是硬伤，不是排版小事",
+      "category": {
+        "original": "一致性",
+        "code": "consist"
+      },
+      "scope": {
+        "level": "PROJECT",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T15:04:42.828Z",
+      "file": "experience/techniques/CONSIST-002.md",
+      "original_category": "一致性",
+      "applicable": "任何版本升级、导出定本、把文件交给外部审校前。"
+    },
+    {
+      "id": "CHAR-001",
+      "name": "人设反差 + 起点终点 + 人物亮点",
+      "category": {
+        "original": "人物",
+        "code": "char"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-22T16:17:48.621Z",
+      "file": "experience/techniques/CHAR-001.md",
+      "original_category": "人物",
+      "applicable": "人物档案设计、角色首次登场、弧光检查。"
+    },
+    {
+      "id": "CHAR-002",
+      "name": "反派座次与智商决定主角含金量",
+      "category": {
+        "original": "人物",
+        "code": "char"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-22T16:17:48.624Z",
+      "file": "experience/techniques/CHAR-002.md",
+      "original_category": "人物",
+      "applicable": "安排卷内对手、升级线与打脸节奏。"
+    },
+    {
+      "id": "CHAR-003",
+      "name": "老书原文：恐怖与肃杀里掺市井俗气与玩笑，才有活人味",
+      "category": {
+        "original": "人物",
+        "code": "char"
+      },
+      "scope": {
+        "level": "PROJECT",
+        "genres": []
+      },
+      "source": {
+        "type": "analysis",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T15:42:08.000Z",
+      "file": "experience/techniques/CHAR-003.md",
+      "original_category": "人物",
+      "applicable": "《忘川》周宁 / 灰叔 / 楼道群像"
+    },
+    {
+      "id": "CHAR-004",
+      "name": "语言指纹与无用细节",
+      "category": {
+        "original": "人物",
+        "code": "char"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T23:06:40.000Z",
+      "file": "experience/techniques/CHAR-004.md",
+      "original_category": "人物",
+      "applicable": null
+    },
+    {
+      "id": "FORESHADOW-001",
+      "name": "伏笔闭环与到期扫描",
+      "category": {
+        "original": "伏笔",
+        "code": "foreshadow"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-22T16:17:48.654Z",
+      "file": "experience/techniques/FORESHADOW-001.md",
+      "original_category": "伏笔",
+      "applicable": "长篇连载的伏笔表/状态库；与 MyClaw 伏笔追踪配合。"
+    },
+    {
+      "id": "INFO-001",
+      "name": "信息量控制节奏：一个梗分阶段喂",
+      "category": {
+        "original": "信息控制",
+        "code": "info"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-22T16:17:48.631Z",
+      "file": "experience/techniques/INFO-001.md",
+      "original_category": "信息控制",
+      "applicable": "感情线推进、悬念揭示、关系变化的章节；防「跳级」。"
+    },
+    {
+      "id": "INFO-002",
+      "name": "审校实录：简介与正文红线分层，别把高概念写进正文",
+      "category": {
+        "original": "信息控制",
+        "code": "info"
+      },
+      "scope": {
+        "level": "PROJECT",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T15:04:42.828Z",
+      "file": "experience/techniques/INFO-002.md",
+      "original_category": "信息控制",
+      "applicable": "写简介、文案、设定与正文对齐时。"
+    },
+    {
+      "id": "CONFLICT-001",
+      "name": "审校实录：剧情结构争议先锁用户拍板骨架，再谈施压方式",
+      "category": {
+        "original": "冲突",
+        "code": "conflict"
+      },
+      "scope": {
+        "level": "PROJECT",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T15:04:42.828Z",
+      "file": "experience/techniques/CONFLICT-001.md",
+      "original_category": "冲突",
+      "applicable": "剧情结构重构、外部编辑给大改方案时。"
+    },
+    {
+      "id": "CONFLICT-002",
+      "name": "核心梗=能反复制造有效冲突的矛盾引擎",
+      "category": {
+        "original": "冲突",
+        "code": "conflict"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-22T16:17:48.628Z",
+      "file": "experience/techniques/CONFLICT-002.md",
+      "original_category": "冲突",
+      "applicable": "开书定核心梗、写文案/书名、卡大纲时回看。"
+    },
+    {
+      "id": "NARR-001",
+      "name": "老书原文：信息靠事情发生带出来，不让人物替作者念设定",
+      "category": {
+        "original": "叙事",
+        "code": "narr"
+      },
+      "scope": {
+        "level": "PROJECT",
+        "genres": []
+      },
+      "source": {
+        "type": "analysis",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T15:42:08.000Z",
+      "file": "experience/techniques/NARR-001.md",
+      "original_category": "叙事",
+      "applicable": "《忘川》设定释放与对白"
+    },
+    {
+      "id": "SCENE-001",
+      "name": "爆款经验：场景锚点与冲突代价",
+      "category": {
+        "original": "场景",
+        "code": "scene"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "analysis",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T15:35:43.171Z",
+      "file": "experience/techniques/SCENE-001.md",
+      "original_category": "场景",
+      "applicable": "《忘川》死神战力恒定、初雪不染血、开门烧阳寿等硬规则的场景落地。"
+    },
+    {
+      "id": "REVIEW-001",
+      "name": "三层诊断：表达、用笔、故事逻辑",
+      "category": {
+        "original": "审稿",
+        "code": "review"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T23:06:40.000Z",
+      "file": "experience/techniques/REVIEW-001.md",
+      "original_category": "审稿",
+      "applicable": null
+    },
+    {
+      "id": "REVIEW-002",
+      "name": "保护清单与删除上限",
+      "category": {
+        "original": "审稿",
+        "code": "review"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T23:06:40.000Z",
+      "file": "experience/techniques/REVIEW-002.md",
+      "original_category": "审稿",
+      "applicable": null
+    },
+    {
+      "id": "REVIEW-003",
+      "name": "十章检查清单：钩子-爽点-信息增量",
+      "category": {
+        "original": "审稿",
+        "code": "review"
+      },
+      "scope": {
+        "level": "PROJECT",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-22T16:17:48.661Z",
+      "file": "experience/techniques/REVIEW-003.md",
+      "original_category": "审稿",
+      "applicable": "每章定稿前、审校报告、连载自检。"
+    },
+    {
+      "id": "REVIEW-004",
+      "name": "审校实录：一次只重写 1 个小节 + 明确删减比例",
+      "category": {
+        "original": "审稿",
+        "code": "review"
+      },
+      "scope": {
+        "level": "PROJECT",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T15:04:42.828Z",
+      "file": "experience/techniques/REVIEW-004.md",
+      "original_category": "审稿",
+      "applicable": "正文底子已定但文体不达标、整章改不动时。"
+    },
+    {
+      "id": "REVIEW-005",
+      "name": "审校实录：先核原文再下判断，计数必须给口径",
+      "category": {
+        "original": "审稿",
+        "code": "review"
+      },
+      "scope": {
+        "level": "PROJECT",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T15:04:42.828Z",
+      "file": "experience/techniques/REVIEW-005.md",
+      "original_category": "审稿",
+      "applicable": "所有改稿、审校、对账轮次；尤其是多人/多 AI 协作时。"
+    },
+    {
+      "id": "REVIEW-006",
+      "name": "审校实录：锁定「已确认保留项」，防止反复误报",
+      "category": {
+        "original": "审稿",
+        "code": "review"
+      },
+      "scope": {
+        "level": "PROJECT",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T15:04:42.828Z",
+      "file": "experience/techniques/REVIEW-006.md",
+      "original_category": "审稿",
+      "applicable": "每轮复发同一批误报时，直接随定本附上。"
+    },
+    {
+      "id": "REVIEW-007",
+      "name": "确定性预检与前后对照指标",
+      "category": {
+        "original": "审稿",
+        "code": "review"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T23:06:40.000Z",
+      "file": "experience/techniques/REVIEW-007.md",
+      "original_category": "审稿",
+      "applicable": null
+    },
+    {
+      "id": "REVIEW-008",
+      "name": "预设迁移：逐段草稿→逐条查→最小唯一补丁",
+      "category": {
+        "original": "审稿",
+        "code": "review"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T15:59:25.000Z",
+      "file": "experience/techniques/REVIEW-008.md",
+      "original_category": "审稿",
+      "applicable": "《忘川》局部补丁返工与跨 AI 交接"
+    },
+    {
+      "id": "DIALOG-001",
+      "name": "爆款经验：对白是动作，不是信息汇报",
+      "category": {
+        "original": "对白",
+        "code": "dialog"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "analysis",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T15:35:43.171Z",
+      "file": "experience/techniques/DIALOG-001.md",
+      "original_category": "对白",
+      "applicable": "所有对白场景；《忘川》灰叔门廊只讲现实规矩、异常观察与代价，不讲「锈渗出来」「怕了十年」这类警句金句。"
+    },
+    {
+      "id": "DIALOG-002",
+      "name": "老书原文：台词带身份，一句话立人，不靠旁白介绍",
+      "category": {
+        "original": "对白",
+        "code": "dialog"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "analysis",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T15:42:08.000Z",
+      "file": "experience/techniques/DIALOG-002.md",
+      "original_category": "对白",
+      "applicable": "周宁 / 灰叔 / 陈默 / 死神对白分腔"
+    },
+    {
+      "id": "DIALOG-003",
+      "name": "预设迁移：对白不挂声音、语气、情绪说明",
+      "category": {
+        "original": "对白",
+        "code": "dialog"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T15:59:25.000Z",
+      "file": "experience/techniques/DIALOG-003.md",
+      "original_category": "对白",
+      "applicable": "《忘川》灰叔 / 周宁 / 死神对白"
+    },
+    {
+      "id": "OPEN-001",
+      "name": "开篇1000字三要素",
+      "category": {
+        "original": "开篇",
+        "code": "open"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-22T16:17:48.600Z",
+      "file": "experience/techniques/OPEN-001.md",
+      "original_category": "开篇",
+      "applicable": "任何章节的开篇；尤其适合改掉「日常流水账」式的慢热开头。"
+    },
+    {
+      "id": "OPEN-002",
+      "name": "开篇钩四型：硬悬疑 / 人设 / 脑洞 / 复仇目标",
+      "category": {
+        "original": "开篇",
+        "code": "open"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-22T16:17:48.603Z",
+      "file": "experience/techniques/OPEN-002.md",
+      "original_category": "开篇",
+      "applicable": "设计第一章、楔子或新卷开篇的钩子类型时。"
+    },
+    {
+      "id": "OPEN-003",
+      "name": "文案200字四要素",
+      "category": {
+        "original": "开篇",
+        "code": "open"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-22T16:17:48.634Z",
+      "file": "experience/techniques/OPEN-003.md",
+      "original_category": "开篇",
+      "applicable": "写小说简介、平台文案、书名时。"
+    },
+    {
+      "id": "OPEN-004",
+      "name": "爆款经验：钩子公式不能替代具体描写力",
+      "category": {
+        "original": "开篇",
+        "code": "open"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "analysis",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T15:35:43.171Z",
+      "file": "experience/techniques/OPEN-004.md",
+      "original_category": "开篇",
+      "applicable": "开书与改开篇；避免只做钩子不磨细节。"
+    },
+    {
+      "id": "OPEN-005",
+      "name": "老书原文：第一句给具体物象与动作，不给氛围判断",
+      "category": {
+        "original": "开篇",
+        "code": "open"
+      },
+      "scope": {
+        "level": "PROJECT",
+        "genres": []
+      },
+      "source": {
+        "type": "analysis",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T15:42:08.000Z",
+      "file": "experience/techniques/OPEN-005.md",
+      "original_category": "开篇",
+      "applicable": "《忘川》开篇与每节起手"
+    },
+    {
+      "id": "OPEN-006",
+      "name": "黄金三章分工法",
+      "category": {
+        "original": "开篇",
+        "code": "open"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-22T16:17:48.596Z",
+      "file": "experience/techniques/OPEN-006.md",
+      "original_category": "开篇",
+      "applicable": "开书前三章；每章只要完成自己的任务，不必塞满信息。"
+    },
+    {
+      "id": "EMOTION-001",
+      "name": "张弛交替：燃暖并行，高压后给呼吸口",
+      "category": {
+        "original": "情绪",
+        "code": "emotion"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-22T16:17:48.618Z",
+      "file": "experience/techniques/EMOTION-001.md",
+      "original_category": "情绪",
+      "applicable": "动作戏/虐点密集的章节；避免读者阅读疲劳。"
+    },
+    {
+      "id": "DESC-001",
+      "name": "老书原文：危险靠物理细节和代价压出来，不靠意象指示灯",
+      "category": {
+        "original": "描写",
+        "code": "desc"
+      },
+      "scope": {
+        "level": "PROJECT",
+        "genres": []
+      },
+      "source": {
+        "type": "analysis",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T15:42:08.000Z",
+      "file": "experience/techniques/DESC-001.md",
+      "original_category": "描写",
+      "applicable": "《忘川》去复读与压迫感营造"
+    },
+    {
+      "id": "STYLE-001",
+      "name": "爆款经验：先治电报体，再谈套词",
+      "category": {
+        "original": "文体",
+        "code": "style"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "analysis",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T15:35:43.171Z",
+      "file": "experience/techniques/STYLE-001.md",
+      "original_category": "文体",
+      "applicable": "《忘川》序章四至六冷硬对峙、动作清单化段落。"
+    },
+    {
+      "id": "STYLE-002",
+      "name": "爆款经验：具象细节压过比喻与拔高",
+      "category": {
+        "original": "文体",
+        "code": "style"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "analysis",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T15:35:43.171Z",
+      "file": "experience/techniques/STYLE-002.md",
+      "original_category": "文体",
+      "applicable": "全篇；尤其替代旧稿警句腔与无功能环境描写。"
+    },
+    {
+      "id": "STYLE-003",
+      "name": "爆款经验：情绪外化为生理反应与决定",
+      "category": {
+        "original": "文体",
+        "code": "style"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "analysis",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T15:35:43.171Z",
+      "file": "experience/techniques/STYLE-003.md",
+      "original_category": "文体",
+      "applicable": "所有情绪与动作描写；《忘川》以社畜麻木现实感压物理违和。"
+    },
+    {
+      "id": "STYLE-004",
+      "name": "爆款经验：语域统一与标点克制",
+      "category": {
+        "original": "文体",
+        "code": "style"
+      },
+      "scope": {
+        "level": "PROJECT",
+        "genres": []
+      },
+      "source": {
+        "type": "analysis",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T15:35:43.171Z",
+      "file": "experience/techniques/STYLE-004.md",
+      "original_category": "文体",
+      "applicable": "全篇通读自检；跨 AI 交接时一并核对。"
+    },
+    {
+      "id": "STYLE-005",
+      "name": "老书原文：说书人插话打破句长匀速，冷感不靠字幕断句",
+      "category": {
+        "original": "文体",
+        "code": "style"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "analysis",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T15:42:08.000Z",
+      "file": "experience/techniques/STYLE-005.md",
+      "original_category": "文体",
+      "applicable": "《忘川》全篇去电报体"
+    },
+    {
+      "id": "STYLE-006",
+      "name": "预设迁移：减少「角色名／代词 + 动作」连续起句",
+      "category": {
+        "original": "文体",
+        "code": "style"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T15:59:25.000Z",
+      "file": "experience/techniques/STYLE-006.md",
+      "original_category": "文体",
+      "applicable": "《忘川》动作段落与场景调度"
+    },
+    {
+      "id": "PROSE-001",
+      "name": "七类 AI 味病征与改稿顺序",
+      "category": {
+        "original": "文笔",
+        "code": "prose"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T23:06:40.000Z",
+      "file": "experience/techniques/PROSE-001.md",
+      "original_category": "文笔",
+      "applicable": null
+    },
+    {
+      "id": "PROSE-002",
+      "name": "具体描写力胜过模板",
+      "category": {
+        "original": "文笔",
+        "code": "prose"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-22T16:17:48.649Z",
+      "file": "experience/techniques/PROSE-002.md",
+      "original_category": "文笔",
+      "applicable": "开篇与世界观呈现；对抗套路感与「AI味」。"
+    },
+    {
+      "id": "PROSE-003",
+      "name": "去AI味：删报告腔与空泛抒情",
+      "category": {
+        "original": "文笔",
+        "code": "prose"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-22T16:17:48.657Z",
+      "file": "experience/techniques/PROSE-003.md",
+      "original_category": "文笔",
+      "applicable": "修订/润色阶段；可配合 Humanizer-zh 规则使用。"
+    },
+    {
+      "id": "PROSE-004",
+      "name": "审校实录：AI 腔四病——字幕断句、动作清单、解释总结、重复确认",
+      "category": {
+        "original": "文笔",
+        "code": "prose"
+      },
+      "scope": {
+        "level": "PROJECT",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T15:04:42.828Z",
+      "file": "experience/techniques/PROSE-004.md",
+      "original_category": "文笔",
+      "applicable": "去 AI 味改稿、冷硬短句拼盘、节奏拖沓时。"
+    },
+    {
+      "id": "PROSE-005",
+      "name": "审校实录：文体定位——麻木现实感压物理违和，不靠金句立人设",
+      "category": {
+        "original": "文笔",
+        "code": "prose"
+      },
+      "scope": {
+        "level": "PROJECT",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T15:04:42.828Z",
+      "file": "experience/techniques/PROSE-005.md",
+      "original_category": "文笔",
+      "applicable": "都市异能／悬疑奇幻的正文定调与返工。"
+    },
+    {
+      "id": "PROSE-006",
+      "name": "预设迁移：禁「不是X，而是Y」与「指节泛白」",
+      "category": {
+        "original": "文笔",
+        "code": "prose"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T15:59:25.000Z",
+      "file": "experience/techniques/PROSE-006.md",
+      "original_category": "文笔",
+      "applicable": "《忘川》全篇通读与改稿自检"
+    },
+    {
+      "id": "END-001",
+      "name": "章末断章：把结果放到下一章开头",
+      "category": {
+        "original": "章节结尾",
+        "code": "end"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-22T16:17:48.610Z",
+      "file": "experience/techniques/END-001.md",
+      "original_category": "章节结尾",
+      "applicable": "每章结尾设计；配套检查：钩子是否与主线/人设相关、是否在下文回收。"
+    },
+    {
+      "id": "CHSTRUCT-001",
+      "name": "Open-Turn-Close 三拍章",
+      "category": {
+        "original": "章节结构",
+        "code": "chstruct"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-22T16:17:48.640Z",
+      "file": "experience/techniques/CHSTRUCT-001.md",
+      "original_category": "章节结构",
+      "applicable": "英文式/网文连载章节检查；尤其适合章节节奏诊断。"
+    },
+    {
+      "id": "CHSTRUCT-002",
+      "name": "起承转合单章法",
+      "category": {
+        "original": "章节结构",
+        "code": "chstruct"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-22T16:17:48.637Z",
+      "file": "experience/techniques/CHSTRUCT-002.md",
+      "original_category": "章节结构",
+      "applicable": "偏日式结构、日常/悬疑/情绪向章节；与章末断章配合。"
+    },
+    {
+      "id": "STRUCT-001",
+      "name": "爆款经验：不写完整四段闭环",
+      "category": {
+        "original": "结构",
+        "code": "struct"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "analysis",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T15:35:43.171Z",
+      "file": "experience/techniques/STRUCT-001.md",
+      "original_category": "结构",
+      "applicable": "段落收尾与章末钩子；与《忘川》章末三选一（新信息/新代价/关系不可逆偏转）并用。"
+    },
+    {
+      "id": "PACING-001",
+      "name": "爆款经验：信息密度必须疏密不均",
+      "category": {
+        "original": "节奏",
+        "code": "pacing"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "analysis",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T15:35:43.171Z",
+      "file": "experience/techniques/PACING-001.md",
+      "original_category": "节奏",
+      "applicable": "全篇段落排布；改稿时优先打散工整对仗。"
+    },
+    {
+      "id": "PACING-002",
+      "name": "番茄式看点密度公式",
+      "category": {
+        "original": "节奏",
+        "code": "pacing"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "analysis",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-22T16:17:48.607Z",
+      "file": "experience/techniques/PACING-002.md",
+      "original_category": "节奏",
+      "applicable": "章节拆细纲、审稿时给每章打「钩子/爽点」计数。"
+    },
+    {
+      "id": "PACING-003",
+      "name": "百万字长篇前30万字节奏骨架",
+      "category": {
+        "original": "节奏",
+        "code": "pacing"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-22T16:17:48.615Z",
+      "file": "experience/techniques/PACING-003.md",
+      "original_category": "节奏",
+      "applicable": "长篇连载规划与卷结构设计；按连载平台调整密度。"
+    },
+    {
+      "id": "PACING-004",
+      "name": "老书原文：段落疏密不均，留白与拟声独立成段是呼吸",
+      "category": {
+        "original": "节奏",
+        "code": "pacing"
+      },
+      "scope": {
+        "level": "PROJECT",
+        "genres": []
+      },
+      "source": {
+        "type": "analysis",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T15:42:08.000Z",
+      "file": "experience/techniques/PACING-004.md",
+      "original_category": "节奏",
+      "applicable": "《忘川》段落节奏"
+    },
+    {
+      "id": "PACING-005",
+      "name": "黄金节奏点四问",
+      "category": {
+        "original": "节奏",
+        "code": "pacing"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-22T16:17:48.612Z",
+      "file": "experience/techniques/PACING-005.md",
+      "original_category": "节奏",
+      "applicable": "分卷/章节大纲阶段；避免「爽感断档」或「危机堆叠」。"
+    },
+    {
+      "id": "POV-001",
+      "name": "审校实录：设定名词不得越过角色认知",
+      "category": {
+        "original": "视角",
+        "code": "pov"
+      },
+      "scope": {
+        "level": "PROJECT",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T15:07:07.868Z",
+      "file": "experience/techniques/POV-001.md",
+      "original_category": "视角",
+      "applicable": "所有带设定专名的正文与旁白；尤其前期零设定播报阶段。"
+    },
+    {
+      "id": "POV-002",
+      "name": "第一人称吐槽要长在人格里",
+      "category": {
+        "original": "视角",
+        "code": "pov"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-22T16:17:48.643Z",
+      "file": "experience/techniques/POV-002.md",
+      "original_category": "视角",
+      "applicable": "第一人称章节、内心吐槽型主角（如陈默式话痨吐槽）。"
+    },
+    {
+      "id": "POV-003",
+      "name": "老书原文：镜头会挪给人群与旁人，不锁死主角感官",
+      "category": {
+        "original": "视角",
+        "code": "pov"
+      },
+      "scope": {
+        "level": "PROJECT",
+        "genres": []
+      },
+      "source": {
+        "type": "analysis",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T15:42:08.000Z",
+      "file": "experience/techniques/POV-003.md",
+      "original_category": "视角",
+      "applicable": "《忘川》场景调度"
+    },
+    {
+      "id": "POV-004",
+      "name": "预设迁移：角色认知分四层核查",
+      "category": {
+        "original": "视角",
+        "code": "pov"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T15:59:25.000Z",
+      "file": "experience/techniques/POV-004.md",
+      "original_category": "视角",
+      "applicable": "《忘川》死神不知诅咒 / 前期空白 / 陈默认知"
+    },
+    {
+      "id": "WORLD-001",
+      "name": "预设迁移：状态快照供续写校时",
+      "category": {
+        "original": "设定",
+        "code": "world"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T15:59:25.000Z",
+      "file": "experience/techniques/WORLD-001.md",
+      "original_category": "设定",
+      "applicable": "《忘川》多章连写与时间线校对"
+    },
+    {
+      "id": "REGISTER-001",
+      "name": "预设迁移：指令与正文语体解耦",
+      "category": {
+        "original": "语体",
+        "code": "register"
+      },
+      "scope": {
+        "level": "GLOBAL",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T15:59:25.000Z",
+      "file": "experience/techniques/REGISTER-001.md",
+      "original_category": "语体",
+      "applicable": "《忘川》现代都市底色防串味"
+    },
+    {
+      "id": "SERIAL-001",
+      "name": "连载更新节奏与存稿策略",
+      "category": {
+        "original": "连载",
+        "code": "serial"
+      },
+      "scope": {
+        "level": "GENRE",
+        "genres": [
+          "webnovel"
+        ]
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-22T16:17:48.652Z",
+      "file": "experience/techniques/SERIAL-001.md",
+      "original_category": "连载",
+      "applicable": "连载排期、存稿规划、每周更新节奏。"
+    },
+    {
+      "id": "HOOK-001",
+      "name": "老书原文：钩子敢挂起来，不急着把悬念收干净",
+      "category": {
+        "original": "钩子",
+        "code": "hook"
+      },
+      "scope": {
+        "level": "PROJECT",
+        "genres": []
+      },
+      "source": {
+        "type": "analysis",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T15:42:08.000Z",
+      "file": "experience/techniques/HOOK-001.md",
+      "original_category": "钩子",
+      "applicable": "《忘川》章末断章"
+    },
+    {
+      "id": "HOOK-002",
+      "name": "预设迁移：结尾控制",
+      "category": {
+        "original": "钩子",
+        "code": "hook"
+      },
+      "scope": {
+        "level": "PROJECT",
+        "genres": []
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-25T15:59:25.000Z",
+      "file": "experience/techniques/HOOK-002.md",
+      "original_category": "钩子",
+      "applicable": "《忘川》段末与章末"
+    },
+    {
+      "id": "GENRE-001",
+      "name": "追放流/慢生活的节奏组合",
+      "category": {
+        "original": "题材",
+        "code": "genre"
+      },
+      "scope": {
+        "level": "GENRE",
+        "genres": [
+          "webnovel"
+        ]
+      },
+      "source": {
+        "type": "internal_review",
+        "references": [],
+        "evidence_level": "provisional"
+      },
+      "confidence": null,
+      "status": "pending",
+      "version": "1.0",
+      "exceptions": [],
+      "counterexamples": [],
+      "related_cards": [],
+      "created_at": "2026-12-22T16:17:48.646Z",
+      "file": "experience/techniques/GENRE-001.md",
+      "original_category": "题材",
+      "applicable": "轻小说/日式奇幻、被低估主角、慢生活经营线。"
+    }
+  ]
+}

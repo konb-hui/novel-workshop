@@ -1,0 +1,18 @@
+{
+  "layer": "GENRE",
+  "count": 2,
+  "cards": [
+    {
+      "id": "SERIAL-001",
+      "name": "连载更新节奏与存稿策略",
+      "file": "experience/techniques/SERIAL-001.md",
+      "status": "pending"
+    },
+    {
+      "id": "GENRE-001",
+      "name": "追放流/慢生活的节奏组合",
+      "file": "experience/techniques/GENRE-001.md",
+      "status": "pending"
+    }
+  ]
+}

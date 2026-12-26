@@ -1,0 +1,19 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ExperienceCard",
+  "type": "object",
+  "required": ["id", "name", "category", "scope", "source", "confidence", "status", "version", "exceptions", "counterexamples", "related_cards"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[A-Z]+-[0-9]{3}$" },
+    "name": { "type": "string", "minLength": 1 },
+    "category": { "type": "object", "required": ["original", "code"], "properties": { "original": { "type": "string" }, "code": { "type": "string" } } },
+    "scope": { "type": "object", "required": ["level", "genres"], "properties": { "level": { "type": "string", "enum": ["GLOBAL", "GENRE", "PROJECT", "USER"] }, "genres": { "type": "array", "items": { "type": "string" } } } },
+    "source": { "type": "object", "required": ["type", "references", "evidence_level"], "properties": { "type": { "type": "string", "enum": ["analysis", "internal_review", "user_feedback", "research", "test"] }, "references": { "type": "array" }, "evidence_level": { "type": "string", "enum": ["provisional", "verified", "contested"] } } },
+    "confidence": { "type": ["number", "null"], "minimum": 0, "maximum": 1, "description": "无实际验证依据时必须为 null，不得伪装成客观统计概率" },
+    "status": { "type": "string", "enum": ["pending", "active", "conditional", "revised", "deprecated"] },
+    "version": { "type": "string" },
+    "exceptions": { "type": "array" },
+    "counterexamples": { "type": "array" },
+    "related_cards": { "type": "array" }
+  }
+}
