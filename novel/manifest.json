@@ -23,8 +23,8 @@
           "id": "PROLOGUE",
           "chapter_no": 0,
           "title": "无名之火",
-          "current_version": 40,
-          "current_version_id": "799ae364-22f4-483f-8325-5e9a63b9882e",
+          "current_version": 41,
+          "current_version_id": "6b5ea7c4-da59-4139-b545-f42174d1682b",
           "status": "current",
           "file": "novel/正文/序章_无名之火.md",
           "outline": "POV：陈默（主）→死神\n目标：阴差阳错开门、首次相遇、立死神立男主（序章已定稿）\n冲突/转折：坠落冥狱、误判敌对、刀架脖颈、放走\n章末钩子：她第一次「慢半拍」；「汐」；裂缝重新发光",
@@ -268,11 +268,17 @@
               "file": "novel/历史版本/PROLOGUE/v40.md",
               "created_at": "2026-12-28T04:08:15.557Z",
               "source": "author_direct_formal_merge"
+            },
+            {
+              "version": 41,
+              "file": "novel/历史版本/PROLOGUE/v41.md",
+              "created_at": "2026-12-28T04:19:30.591Z",
+              "source": "author_direct_formal_idiom_pass"
             }
           ],
-          "word_count": 9322,
+          "word_count": 9303,
           "word_count_basis": "正文纯汉字 U+4E00–U+9FFF，不含导出标题与元信息行",
-          "last_modified": "2026-12-28T04:08:15.557Z",
+          "last_modified": "2026-12-28T04:19:30.591Z",
           "review_status": "pending",
           "db_word_count": 7785
         },
@@ -280,8 +286,8 @@
           "id": "V1C01",
           "chapter_no": 1,
           "title": "裂缝",
-          "current_version": 21,
-          "current_version_id": "0e4b0e61-5f1e-4f32-98a9-bb5b5fa1d2b0",
+          "current_version": 22,
+          "current_version_id": "d13a28d2-5c83-4658-b5ed-0e7ffd33af69",
           "status": "current",
           "file": "novel/正文/第01章_裂缝.md",
           "outline": "POV：陈默\n目标：确认「这不是梦」\n冲突/转折：跨过裂缝回到人间，裂缝跟到出租屋墙上、左腕疤发烫\n章末钩子：灰叔出现在他门口",
@@ -411,11 +417,17 @@
               "file": "novel/历史版本/V1C01/v21.md",
               "created_at": "2026-12-26T12:48:37.325Z",
               "source": "author_approved_merge"
+            },
+            {
+              "version": 22,
+              "file": "novel/历史版本/V1C01/v22.md",
+              "created_at": "2026-12-28T04:19:30.591Z",
+              "source": "author_direct_formal_idiom_pass"
             }
           ],
-          "word_count": 7519,
+          "word_count": 7515,
           "word_count_basis": "正文纯汉字 U+4E00–U+9FFF，不含导出标题与元信息行",
-          "last_modified": "2026-12-26T12:48:37.325Z",
+          "last_modified": "2026-12-28T04:19:30.591Z",
           "review_status": "pending",
           "db_word_count": 7591
         },
@@ -423,8 +435,8 @@
           "id": "V1C02",
           "chapter_no": 2,
           "title": "门槛",
-          "current_version": 2,
-          "current_version_id": null,
+          "current_version": 3,
+          "current_version_id": "855e2b20-9d00-4103-bfd9-e9764b98541d",
           "status": "current",
           "file": "novel/正文/第02章_门槛.md",
           "outline": "POV：陈默\n目标：体质真相初揭（不坠之魂、开门烧阳寿），只揭现实代价，不把陈默写成天选救世主\n冲突/转折：灰叔守规矩立封口令，讲清开门烧阳寿与蚀日常记忆；门缝异动试探底线；她（死神 POV 插）不理解自己为何放走「异物」\n微损耗/代价：开门烧阳寿、现实作息与社交失控、日常记忆滑落\n章末钩子：新代价账单——叫不出周宁的名字，凌晨备忘录里出现自己不记得写过的字",
@@ -440,11 +452,17 @@
               "file": "novel/历史版本/V1C02/v02.md",
               "created_at": "2026-12-26T03:58:47.183790Z",
               "source": "continuity_time_fix"
+            },
+            {
+              "version": 3,
+              "file": "novel/历史版本/V1C02/v03.md",
+              "created_at": "2026-12-28T04:19:30.591Z",
+              "source": "author_direct_formal_idiom_pass"
             }
           ],
-          "word_count": 7216,
+          "word_count": 7207,
           "word_count_basis": "正文纯汉字 U+4E00–U+9FFF，不含导出标题与元信息行",
-          "last_modified": "2026-12-26T03:58:47.183790Z",
+          "last_modified": "2026-12-28T04:19:30.591Z",
           "review_status": "pending",
           "db_word_count": 0
         },
@@ -651,8 +669,8 @@
   "chapter_count": {
     "written": 2,
     "outlined": 14,
-    "total_versions": 57
+    "total_versions": 66
   },
   "conflicts": [],
-  "generated_at": "2026-12-28T04:08:15.557Z"
+  "generated_at": "2026-12-28T04:19:30.591Z"
 }
