@@ -23,8 +23,8 @@
           "id": "PROLOGUE",
           "chapter_no": 0,
           "title": "无名之火",
-          "current_version": 41,
-          "current_version_id": "6b5ea7c4-da59-4139-b545-f42174d1682b",
+          "current_version": 42,
+          "current_version_id": "c782e8a7-5e95-466e-a4e1-63ea1a74e4e9",
           "status": "current",
           "file": "novel/正文/序章_无名之火.md",
           "outline": "POV：陈默（主）→死神\n目标：阴差阳错开门、首次相遇、立死神立男主（序章已定稿）\n冲突/转折：坠落冥狱、误判敌对、刀架脖颈、放走\n章末钩子：她第一次「慢半拍」；「汐」；裂缝重新发光",
@@ -274,11 +274,17 @@
               "file": "novel/历史版本/PROLOGUE/v41.md",
               "created_at": "2026-12-28T04:19:30.591Z",
               "source": "author_direct_formal_idiom_pass"
+            },
+            {
+              "version": 42,
+              "file": "novel/历史版本/PROLOGUE/v42.md",
+              "created_at": "2026-12-28T04:54:00.816Z",
+              "source": "author_direct_formal_style_v12_review"
             }
           ],
-          "word_count": 9303,
+          "word_count": 9291,
           "word_count_basis": "正文纯汉字 U+4E00–U+9FFF，不含导出标题与元信息行",
-          "last_modified": "2026-12-28T04:19:30.591Z",
+          "last_modified": "2026-12-28T04:54:00.816Z",
           "review_status": "pending",
           "db_word_count": 7785
         },
@@ -286,8 +292,8 @@
           "id": "V1C01",
           "chapter_no": 1,
           "title": "裂缝",
-          "current_version": 22,
-          "current_version_id": "d13a28d2-5c83-4658-b5ed-0e7ffd33af69",
+          "current_version": 23,
+          "current_version_id": "2607aec0-d96e-429f-943c-e53d65fa6b82",
           "status": "current",
           "file": "novel/正文/第01章_裂缝.md",
           "outline": "POV：陈默\n目标：确认「这不是梦」\n冲突/转折：跨过裂缝回到人间，裂缝跟到出租屋墙上、左腕疤发烫\n章末钩子：灰叔出现在他门口",
@@ -423,11 +429,17 @@
               "file": "novel/历史版本/V1C01/v22.md",
               "created_at": "2026-12-28T04:19:30.591Z",
               "source": "author_direct_formal_idiom_pass"
+            },
+            {
+              "version": 23,
+              "file": "novel/历史版本/V1C01/v23.md",
+              "created_at": "2026-12-28T04:54:00.816Z",
+              "source": "author_direct_formal_style_v12_review"
             }
           ],
-          "word_count": 7515,
+          "word_count": 7516,
           "word_count_basis": "正文纯汉字 U+4E00–U+9FFF，不含导出标题与元信息行",
-          "last_modified": "2026-12-28T04:19:30.591Z",
+          "last_modified": "2026-12-28T04:54:00.816Z",
           "review_status": "pending",
           "db_word_count": 7591
         },
@@ -435,8 +447,8 @@
           "id": "V1C02",
           "chapter_no": 2,
           "title": "门槛",
-          "current_version": 3,
-          "current_version_id": "855e2b20-9d00-4103-bfd9-e9764b98541d",
+          "current_version": 4,
+          "current_version_id": "de4610c3-4401-4c70-90cd-96f14179ea7c",
           "status": "current",
           "file": "novel/正文/第02章_门槛.md",
           "outline": "POV：陈默\n目标：体质真相初揭（不坠之魂、开门烧阳寿），只揭现实代价，不把陈默写成天选救世主\n冲突/转折：灰叔守规矩立封口令，讲清开门烧阳寿与蚀日常记忆；门缝异动试探底线；她（死神 POV 插）不理解自己为何放走「异物」\n微损耗/代价：开门烧阳寿、现实作息与社交失控、日常记忆滑落\n章末钩子：新代价账单——叫不出周宁的名字，凌晨备忘录里出现自己不记得写过的字",
@@ -458,11 +470,17 @@
               "file": "novel/历史版本/V1C02/v03.md",
               "created_at": "2026-12-28T04:19:30.591Z",
               "source": "author_direct_formal_idiom_pass"
+            },
+            {
+              "version": 4,
+              "file": "novel/历史版本/V1C02/v04.md",
+              "created_at": "2026-12-28T04:54:00.816Z",
+              "source": "author_direct_formal_style_v12_review"
             }
           ],
-          "word_count": 7207,
+          "word_count": 7200,
           "word_count_basis": "正文纯汉字 U+4E00–U+9FFF，不含导出标题与元信息行",
-          "last_modified": "2026-12-28T04:19:30.591Z",
+          "last_modified": "2026-12-28T04:54:00.816Z",
           "review_status": "pending",
           "db_word_count": 0
         },
@@ -669,8 +687,8 @@
   "chapter_count": {
     "written": 2,
     "outlined": 14,
-    "total_versions": 66
+    "total_versions": 69
   },
   "conflicts": [],
-  "generated_at": "2026-12-28T04:19:30.591Z"
+  "generated_at": "2026-12-28T04:54:00.816Z"
 }
