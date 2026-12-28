@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "source": "myclaw-app-review-ui",
+  "createdAt": "2026-12-28 11:58:42",
+  "reportPath": "novel/审查报告/序章v39全章复扫报告.md",
+  "headBefore": "913ebc553532c07b0550e19e9611cb34fd53a12f",
+  "globalNote": "",
+  "items": [
+    {
+      "id": "SCAN-P2-03",
+      "choice": "apply",
+      "note": "",
+      "verdictText": "按建议修改"
+    },
+    {
+      "id": "SCAN-P2-04",
+      "choice": "apply",
+      "note": "",
+      "verdictText": "按建议修改"
+    },
+    {
+      "id": "SCAN-P3-01",
+      "choice": "apply",
+      "note": "",
+      "verdictText": "按建议修改"
+    },
+    {
+      "id": "SCAN-P3-03",
+      "choice": "apply",
+      "note": "L77 改「蓝马甲的影子刚没进暗处」",
+      "verdictText": "按建议修改（补充：L77 改「蓝马甲的影子刚没进暗处」）"
+    },
+    {
+      "id": "SCAN-P3-04",
+      "choice": "apply",
+      "note": "L33 改「路灯的光斜擦过墙皮，缝里照不进一点光」",
+      "verdictText": "按建议修改（补充：L33 改「路灯的光斜擦过墙皮，缝里照不进一点光」）"
+    },
+    {
+      "id": "SCAN-P3-05",
+      "choice": "apply",
+      "note": "删「拎着空瓶」，直接「下楼去巷口便利店」",
+      "verdictText": "按建议修改（补充：删「拎着空瓶」，直接「下楼去巷口便利店」）"
+    },
+    {
+      "id": "SCAN-P3-06",
+      "choice": "apply",
+      "note": "",
+      "verdictText": "按建议修改"
+    },
+    {
+      "id": "SCAN-P3-07",
+      "choice": "apply",
+      "note": "",
+      "verdictText": "按建议修改"
+    },
+    {
+      "id": "SCAN-P3-08",
+      "choice": "custom",
+      "note": "你这个建议修改也怪怪的，他到底是缩手还是抬手，缩手之前应该先抬手，没抬手怎么缩手",
+      "verdictText": "你这个建议修改也怪怪的，他到底是缩手还是抬手，缩手之前应该先抬手，没抬手怎么缩手"
+    },
+    {
+      "id": "SCAN-P3-09",
+      "choice": "apply",
+      "note": "",
+      "verdictText": "按建议修改"
+    },
+    {
+      "id": "SCAN-P2-05",
+      "choice": "apply",
+      "note": "",
+      "verdictText": "按建议修改"
+    },
+    {
+      "id": "SCAN-P2-01",
+      "choice": "apply",
+      "note": "",
+      "verdictText": "按建议修改"
+    },
+    {
+      "id": "SCAN-P2-02",
+      "choice": "custom",
+      "note": "你这个修改也有问题，他都不在家，他怎么知道猫不出来吃，而且这猫养了这么久，为啥突然因为他的气味不吃",
+      "verdictText": "你这个修改也有问题，他都不在家，他怎么知道猫不出来吃，而且这猫养了这么久，为啥突然因为他的气味不吃"
+    },
+    {
+      "id": "SCAN-P3-02",
+      "choice": "apply",
+      "note": "",
+      "verdictText": "按建议修改"
+    }
+  ]
+}
