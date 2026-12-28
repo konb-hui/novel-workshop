@@ -1,12 +1,12 @@
 ---
 chapter_id: PROLOGUE
-version: 47
+version: 48
 source: novel/manifest.json + novel/设定/设定_v20_当前.md + novel/正文/序章_无名之火.md
 basis: 正文纯汉字 U+4E00–U+9FFF
 note: 快照只能辅助核对，争议时必须回现行正文核实；数据库记忆库含旧稿残留，不直接采信。
 ---
 
-# PROLOGUE　无名之火 · 状态快照（v47）
+# PROLOGUE　无名之火 · 状态快照（v48）
 
 ## 精确时间
 - Day 0 23:47：出地铁口走左边近路；23:50 裁缝铺外墙初见裂缝，随后鼻血、耳鸣、左腕旧疤发烫。
