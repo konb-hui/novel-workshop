@@ -4,9 +4,9 @@
 
 | 章 ID | 标题 | 状态 | 现行版本 | 纯汉字 | 历史版本数 | 审校状态 |
 |---|---|---|---:|---:|---:|---|
-| PROLOGUE | 无名之火 | current | 37 | 7784 | 37 | pending |
-| V1C01 | 裂缝 | current | 19 | 7588 | 19 | pending |
-| V1C02 | 门槛 | current | 2 | 7216 | 2 | pending |
+| PROLOGUE | 无名之火 | current | 43 | 10324 | 43 | pending |
+| V1C01 | 裂缝 | current | 23 | 7516 | 23 | pending |
+| V1C02 | 门槛 | current | 4 | 7200 | 4 | pending |
 | V1C03 | 初雪再临 | outline | — | 0 | 0 | not_written |
 | V1C04 | 鸦翁 | outline | — | 0 | 0 | not_written |
 | V1C05 | 名字 | outline | — | 0 | 0 | not_written |
@@ -19,6 +19,6 @@
 | V1C12 | 锚 | outline | — | 0 | 0 | not_written |
 | V1C13 | 回头 | outline | — | 0 | 0 | not_written |
 
-## 校验结果：0 项问题，2 项提示
+## 校验结果：0 项问题，0 项提示
 
 - 无问题。

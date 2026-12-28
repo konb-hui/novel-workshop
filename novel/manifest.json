@@ -23,8 +23,8 @@
           "id": "PROLOGUE",
           "chapter_no": 0,
           "title": "无名之火",
-          "current_version": 42,
-          "current_version_id": "c782e8a7-5e95-466e-a4e1-63ea1a74e4e9",
+          "current_version": 43,
+          "current_version_id": "37c44f8a-9768-4a18-9851-0e70ece0fa23",
           "status": "current",
           "file": "novel/正文/序章_无名之火.md",
           "outline": "POV：陈默（主）→死神\n目标：阴差阳错开门、首次相遇、立死神立男主（序章已定稿）\n冲突/转折：坠落冥狱、误判敌对、刀架脖颈、放走\n章末钩子：她第一次「慢半拍」；「汐」；裂缝重新发光",
@@ -280,11 +280,17 @@
               "file": "novel/历史版本/PROLOGUE/v42.md",
               "created_at": "2026-12-28T04:54:00.816Z",
               "source": "author_direct_formal_style_v12_review"
+            },
+            {
+              "version": 43,
+              "file": "novel/历史版本/PROLOGUE/v43.md",
+              "created_at": "2026-12-28T12:12:12.041Z",
+              "source": "author_direct_formal_v4_replacement"
             }
           ],
-          "word_count": 9291,
+          "word_count": 10324,
           "word_count_basis": "正文纯汉字 U+4E00–U+9FFF，不含导出标题与元信息行",
-          "last_modified": "2026-12-28T04:54:00.816Z",
+          "last_modified": "2026-12-28T12:12:12.041Z",
           "review_status": "pending",
           "db_word_count": 7785
         },
@@ -687,8 +693,8 @@
   "chapter_count": {
     "written": 2,
     "outlined": 14,
-    "total_versions": 69
+    "total_versions": 70
   },
   "conflicts": [],
-  "generated_at": "2026-12-28T04:54:00.816Z"
+  "generated_at": "2026-12-28T12:12:12.041Z"
 }
