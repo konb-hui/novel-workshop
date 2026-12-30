@@ -35,7 +35,9 @@ test("未知任务/缺失规则包明确报错", () => {
 
 test("质量检查分级：红线词阻断，AI腔警告，干净文本通过", () => {
   assert.equal(checkText("她心动了", { forbiddenWords: ["心动"] }).status, "blocked");
-  assert.equal(checkText("这不是逃避，而是选择。").status, "warning");
+  // 正常修辞偶发不误报；高频机械复现才警告
+  assert.equal(checkText("这不是逃避，而是选择。他把门关上，雨声一下子远了。").status, "pass");
+  assert.equal(checkText("不是风，而是雨。不是冷，而是饿。不是怕，而是累。不是走，而是逃。").status, "warning");
   assert.equal(checkText("他把报销单塞进包里，电梯门正好开了。").status, "pass");
   assert.equal(checkText("").status, "blocked");
 });
@@ -51,4 +53,31 @@ test("导出规则包可独立加载、校验通过，本地改动被拒绝覆�
   execFileSync("node", ["literary-engine/scripts/verify-package.mjs", "--package", target], { cwd: join(import.meta.dirname, "..", "..") });
   writeFileSync(join(target, "core/style.md"), readFileSync(join(target, "core/style.md"), "utf8") + "\n本地手改");
   assert.throws(() => execFileSync("node", ["literary-engine/scripts/export-package.mjs", "--target", target], { cwd: join(import.meta.dirname, "..", ".."), stdio: "pipe" }), /拒绝覆盖|Command failed/);
+});
+
+test("导出保留额外文件；中断回滚不留半更新；恢复后可重新同步", () => {
+  const dir = mkdtempSync(join(tmpdir(), "le-safe-"));
+  const target = join(dir, "pkg");
+  const cwd = join(import.meta.dirname, "..", "..");
+  execFileSync("node", ["literary-engine/scripts/export-package.mjs", "--target", target], { cwd });
+  writeFileSync(join(target, "用户自己的文件.txt"), "不要删我");
+  const before = readFileSync(join(target, "core/style.md"), "utf8");
+  // 模拟中断：应失败且回滚，额外文件保留，受管理文件不变
+  assert.throws(() => execFileSync("node", ["literary-engine/scripts/export-package.mjs", "--target", target],
+    { cwd, env: { ...process.env, LE_EXPORT_FAIL_AFTER: "2" }, stdio: "pipe" }));
+  assert.equal(readFileSync(join(target, "用户自己的文件.txt"), "utf8"), "不要删我");
+  assert.equal(readFileSync(join(target, "core/style.md"), "utf8"), before);
+  // 恢复：再次同步成功，额外文件仍在
+  execFileSync("node", ["literary-engine/scripts/export-package.mjs", "--target", target], { cwd });
+  assert.equal(readFileSync(join(target, "用户自己的文件.txt"), "utf8"), "不要删我");
+  execFileSync("node", ["literary-engine/scripts/verify-package.mjs", "--package", target], { cwd });
+});
+
+test("Muse 项目级指令入口存在且声明自动加载与非小说隔离", () => {
+  const root = join(import.meta.dirname, "..", "..");
+  const agents = readFileSync(join(root, "AGENTS.md"), "utf8");
+  const claude = readFileSync(join(root, "CLAUDE.md"), "utf8");
+  assert.ok(agents.includes("claude-brief.mjs") && agents.includes("非小说任务"));
+  assert.ok(agents.includes("不是「程序级拦截"));
+  assert.ok(claude.includes("AGENTS.md"));
 });
