@@ -44,6 +44,7 @@
 - `workflows/` —— 章节写作、章节审校、作品研究、经验验证、反馈学习五条工作流
 - `research/` —— 33 份研究来源结构化索引、5 张待批候选经验卡
 - `feedback/feedback-log.json` —— 用户反馈记录（10 条，全部 PROJECT 层）
+- `literary-engine/` —— Literary Engine 唯一权威规则源（文风/认知/自主性/语体/节奏/质量检查、任务配置、Prompt Compiler、规则包导出与校验）；MyClaw/Fairy 使用导出的本地规则包，见 `literary-engine/README.md`
 - `schemas/`、`scripts/`、`reports/`、`tests/` —— 数据结构、验证/恢复/冲突检查脚本、阶段报告与十项验收证据
 - `数据导出/` —— 结构化 JSON，便于换 AI 或换工具接手
 
