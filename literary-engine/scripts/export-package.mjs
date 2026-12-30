@@ -35,13 +35,25 @@ function safeRel(rel) {
   if (abs !== resolve(target) && !abs.startsWith(resolve(target) + sep)) return null;
   return norm;
 }
+function isSymlink(p) {
+  try { return lstatSync(p).isSymbolicLink(); } catch { return false; } // lstat 可识别悬空链接
+}
 function assertNoSymlink(rel) {
   let cur = resolve(target);
   for (const part of rel.split("/")) {
     cur = join(cur, part);
-    if (existsSync(cur) && lstatSync(cur).isSymbolicLink()) {
-      throw new Error(`拒绝同步：受管理路径含符号链接 ${rel}`);
-    }
+    if (isSymlink(cur)) throw new Error(`拒绝同步：受管理路径含符号链接 ${rel}`);
+  }
+}
+// 从文件系统根目录到目标目录的全部已有组件逐一检查，任一符号链接即拒绝，
+// 防止目标目录自身或任一父目录被链接到目录外。
+function assertTargetPathSafe() {
+  const abs = resolve(target);
+  const parts = abs.split(sep).filter(Boolean);
+  let cur = sep;
+  for (const part of parts) {
+    cur = join(cur, part);
+    if (isSymlink(cur)) throw new Error(`拒绝同步：目标路径组件是符号链接 ${cur}`);
   }
 }
 function validatePrevManifest(m) {
@@ -106,8 +118,9 @@ if (existsSync(manifestPath)) {
 }
 const staleManaged = Object.keys(prevFiles).filter((rel) => !files.includes(rel)); // 旧版管理、新版已移除的文件
 
+try { assertTargetPathSafe(); } catch (e) { console.error(e.message); process.exit(1); }
 mkdirSync(target, { recursive: true });
-if (lstatSync(target).isSymbolicLink()) { console.error("拒绝同步：目标目录是符号链接"); process.exit(1); }
+try { assertTargetPathSafe(); } catch (e) { console.error(e.message); process.exit(1); }
 try { for (const rel of [...files, ...Object.keys(prevFiles), "package-manifest.json"]) assertNoSymlink(rel); }
 catch (e) { console.error(e.message); process.exit(1); }
 const stamp = `${process.pid}-${Date.now()}`;

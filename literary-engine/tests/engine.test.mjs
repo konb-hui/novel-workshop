@@ -113,3 +113,33 @@ test("导出路径安全：恶意 manifest、路径逃逸、符号链接均被�
   assert.throws(tryExport);
   assert.equal(readFileSync(outside, "utf8"), "目录外文件");
 });
+
+test("导出路径安全：目标/父目录/多级父目录/受管理目录/悬空符号链接均拒绝", () => {
+  const cwd = join(import.meta.dirname, "..", "..");
+  const dir = mkdtempSync(join(tmpdir(), "le-link-"));
+  const outside = join(dir, "outside");
+  execFileSync("mkdir", ["-p", outside]);
+  writeFileSync(join(outside, "keep.txt"), "目录外文件");
+  const run = (target) => execFileSync("node", ["literary-engine/scripts/export-package.mjs", "--target", target], { cwd, stdio: "pipe" });
+  const intact = () => assert.equal(readFileSync(join(outside, "keep.txt"), "utf8"), "目录外文件");
+
+  // 目标目录自身是符号链接
+  symlinkSync(outside, join(dir, "link-target"));
+  assert.throws(() => run(join(dir, "link-target"))); intact();
+  // 父目录是符号链接
+  symlinkSync(outside, join(dir, "link-parent"));
+  assert.throws(() => run(join(dir, "link-parent", "pkg"))); intact();
+  // 多级父目录中存在符号链接
+  execFileSync("mkdir", ["-p", join(dir, "a", "b")]);
+  symlinkSync(outside, join(dir, "a", "b", "link"));
+  assert.throws(() => run(join(dir, "a", "b", "link", "pkg"))); intact();
+  // 受管理目录是符号链接 + 悬空符号链接
+  const target = join(dir, "pkg");
+  run(target);
+  rmSync(join(target, "core"), { recursive: true });
+  symlinkSync(outside, join(target, "core"));
+  assert.throws(() => run(target)); intact();
+  rmSync(join(target, "core"));
+  symlinkSync(join(dir, "不存在的目标"), join(target, "core"));
+  assert.throws(() => run(target)); intact();
+});
