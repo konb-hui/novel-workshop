@@ -1,0 +1,1 @@
+{"name":"novel-workshop","private":true,"scripts":{"test":"node --test literary-engine/tests/engine.test.mjs","test:literary":"node --test literary-engine/tests/engine.test.mjs"},"type":"module"}

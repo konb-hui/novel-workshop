@@ -10,8 +10,8 @@
  * - 同步完成后重新校验逐文件哈希与包哈希。
  * 环境变量 LE_EXPORT_FAIL_AFTER=<n> 仅供测试模拟第 n 个文件替换后中断。
  */
-import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, statSync, rmSync, renameSync, copyFileSync } from "node:fs";
-import { join, dirname, relative } from "node:path";
+import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, statSync, lstatSync, rmSync, renameSync, copyFileSync } from "node:fs";
+import { join, dirname, relative, resolve, sep, isAbsolute } from "node:path";
 import { fileURLToPath } from "node:url";
 import { execFileSync } from "node:child_process";
 import { sha256, loadEngine } from "../compiler/prompt-compiler.mjs";
@@ -24,6 +24,39 @@ if (!target) { console.error("用法：export-package.mjs --target <目录> [--f
 
 const sourceRoot = join(dirname(fileURLToPath(import.meta.url)), "..");
 const engine = loadEngine(sourceRoot); // 同步前校验源：模块缺失/任务引用错误直接失败
+
+// 路径安全：受管理文件必须是目标目录内的相对路径，拒绝绝对路径、.. 与逃逸；
+// 任一路径组件是符号链接即拒绝，防止同步/备份/删除/回滚影响目标目录外文件。
+function safeRel(rel) {
+  if (typeof rel !== "string" || !rel || isAbsolute(rel) || rel.includes("\\")) return null;
+  const norm = rel.split("/").filter((s) => s && s !== ".").join("/");
+  if (!norm || norm.split("/").includes("..")) return null;
+  const abs = resolve(target, norm);
+  if (abs !== resolve(target) && !abs.startsWith(resolve(target) + sep)) return null;
+  return norm;
+}
+function assertNoSymlink(rel) {
+  let cur = resolve(target);
+  for (const part of rel.split("/")) {
+    cur = join(cur, part);
+    if (existsSync(cur) && lstatSync(cur).isSymbolicLink()) {
+      throw new Error(`拒绝同步：受管理路径含符号链接 ${rel}`);
+    }
+  }
+}
+function validatePrevManifest(m) {
+  if (!m || typeof m !== "object" || Array.isArray(m)) throw new Error("旧 package-manifest.json 结构非法：不是对象");
+  if (typeof m.version !== "string" || typeof m.package_hash !== "string") throw new Error("旧 package-manifest.json 结构非法：缺 version/package_hash");
+  if (!m.files || typeof m.files !== "object" || Array.isArray(m.files)) throw new Error("旧 package-manifest.json 结构非法：files 不是对象");
+  const out = {};
+  for (const [rel, hash] of Object.entries(m.files)) {
+    const safe = safeRel(rel);
+    if (!safe) throw new Error(`拒绝同步：旧清单含非法路径 ${JSON.stringify(rel)}`);
+    if (typeof hash !== "string" || !/^[0-9a-f]{64}$/.test(hash)) throw new Error(`旧 package-manifest.json 结构非法：${rel} 哈希不合法`);
+    out[safe] = hash;
+  }
+  return out;
+}
 
 function listFiles(dir, base = dir) {
   const out = [];
@@ -54,7 +87,11 @@ const manifest = {
 const manifestPath = join(target, "package-manifest.json");
 let prevFiles = {};
 if (existsSync(manifestPath)) {
-  prevFiles = JSON.parse(readFileSync(manifestPath, "utf8")).files || {};
+  let prevManifest;
+  try { prevManifest = JSON.parse(readFileSync(manifestPath, "utf8")); }
+  catch { console.error("拒绝同步：旧 package-manifest.json 不是合法 JSON"); process.exit(1); }
+  try { prevFiles = validatePrevManifest(prevManifest); }
+  catch (e) { console.error(`拒绝同步：${e.message}`); process.exit(1); }
   if (!force) {
     const dirty = [];
     for (const [rel, hash] of Object.entries(prevFiles)) {
@@ -70,6 +107,9 @@ if (existsSync(manifestPath)) {
 const staleManaged = Object.keys(prevFiles).filter((rel) => !files.includes(rel)); // 旧版管理、新版已移除的文件
 
 mkdirSync(target, { recursive: true });
+if (lstatSync(target).isSymbolicLink()) { console.error("拒绝同步：目标目录是符号链接"); process.exit(1); }
+try { for (const rel of [...files, ...Object.keys(prevFiles), "package-manifest.json"]) assertNoSymlink(rel); }
+catch (e) { console.error(e.message); process.exit(1); }
 const stamp = `${process.pid}-${Date.now()}`;
 const staging = join(target, `.le-staging-${stamp}`);
 const backup = join(target, `.le-backup-${stamp}`);

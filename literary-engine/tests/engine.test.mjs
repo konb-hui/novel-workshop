@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { mkdtempSync, writeFileSync, readFileSync } from "node:fs";
+import { mkdtempSync, writeFileSync, readFileSync, rmSync, symlinkSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { execFileSync } from "node:child_process";
@@ -80,4 +80,36 @@ test("Muse 项目级指令入口存在且声明自动加载与非小说隔离", 
   assert.ok(agents.includes("claude-brief.mjs") && agents.includes("非小说任务"));
   assert.ok(agents.includes("不是「程序级拦截"));
   assert.ok(claude.includes("AGENTS.md"));
+});
+
+test("导出路径安全：恶意 manifest、路径逃逸、符号链接均被拒绝且不影响目录外文件", () => {
+  const cwd = join(import.meta.dirname, "..", "..");
+  const dir = mkdtempSync(join(tmpdir(), "le-path-"));
+  const target = join(dir, "pkg");
+  const outside = join(dir, "outside.txt");
+  writeFileSync(outside, "目录外文件");
+  execFileSync("node", ["literary-engine/scripts/export-package.mjs", "--target", target], { cwd });
+  const manPath = join(target, "package-manifest.json");
+  const good = readFileSync(manPath, "utf8");
+  const tryExport = () => execFileSync("node", ["literary-engine/scripts/export-package.mjs", "--target", target], { cwd, stdio: "pipe" });
+
+  for (const evil of ["../outside.txt", "/etc/passwd", "core/../../outside.txt", "core\\..\\outside.txt"]) {
+    const m = JSON.parse(good);
+    m.files[evil] = "a".repeat(64);
+    writeFileSync(manPath, JSON.stringify(m));
+    assert.throws(tryExport, undefined, `应拒绝非法路径 ${evil}`);
+    assert.equal(readFileSync(outside, "utf8"), "目录外文件");
+  }
+  // 异常 manifest 结构
+  for (const bad of ["[]", "{}", JSON.stringify({ version: "1", package_hash: "x", files: [] }),
+                     JSON.stringify({ version: "1", package_hash: "x", files: { "core/style.md": "not-a-hash" } }), "not json"]) {
+    writeFileSync(manPath, bad);
+    assert.throws(tryExport);
+  }
+  writeFileSync(manPath, good);
+  // 符号链接：受管理文件被换成指向目录外的链接
+  rmSync(join(target, "core/style.md"));
+  symlinkSync(outside, join(target, "core/style.md"));
+  assert.throws(tryExport);
+  assert.equal(readFileSync(outside, "utf8"), "目录外文件");
 });
