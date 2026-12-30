@@ -388,7 +388,7 @@
           "id": "V1C01",
           "chapter_no": 1,
           "title": "裂缝",
-          "current_version": 24,
+          "current_version": 25,
           "current_version_id": "e81d6900-213b-4e53-85ac-f16a7fbd3de8",
           "status": "current",
           "file": "novel/正文/第01章_裂缝.md",
@@ -537,11 +537,17 @@
               "file": "novel/历史版本/V1C01/v24.md",
               "created_at": "2026-12-28T13:10:43.276Z",
               "source": "author_direct_formal_injury_cost"
+            },
+            {
+              "version": 25,
+              "file": "novel/历史版本/V1C01/v25.md",
+              "created_at": "2026-12-30T08:29:57.593735Z",
+              "source": "claude_ch1_rewrite_v21"
             }
           ],
-          "word_count": 7530,
+          "word_count": 7545,
           "word_count_basis": "正文纯汉字 U+4E00–U+9FFF，不含导出标题与元信息行",
-          "last_modified": "2026-12-28T13:10:43.276Z",
+          "last_modified": "2026-12-30T08:29:57.593735Z",
           "review_status": "pending",
           "db_word_count": 7591
         },
